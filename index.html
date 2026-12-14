@@ -1,1540 +1,1329 @@
 <!DOCTYPE html>
 <html lang="vi" class="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FF PRO SENS 2026 - Độ Nhạy Full Đỏ & DPI Chuẩn Nhất iOS / Android</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Google Fonts: Orbitron, Rajdhani & Be Vietnam Pro -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
-
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
-                        orbitron: ['"Orbitron"', 'sans-serif'],
-                        rajdhani: ['"Rajdhani"', 'sans-serif'],
-                    },
-                    colors: {
-                        carbon: {
-                            950: '#070709',
-                            900: '#0d0d12',
-                            850: '#13131b',
-                            800: '#1a1a24',
-                        },
-                        neon: {
-                            red: '#ff1e42',
-                            crimson: '#d90429',
-                            glow: '#ff3b5c',
-                            gold: '#ffb703',
-                            cyan: '#00f5d4'
-                        }
-                    },
-                    animation: {
-                        'pulse-glow': 'pulseGlow 2.5s infinite ease-in-out',
-                        'scanline': 'scanline 4s linear infinite',
-                        'float': 'float 3s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        pulseGlow: {
-                            '0%, 100%': { boxShadow: '0 0 18px rgba(255, 30, 66, 0.45), inset 0 0 10px rgba(255, 30, 66, 0.2)' },
-                            '50%': { boxShadow: '0 0 32px rgba(255, 30, 66, 0.85), inset 0 0 16px rgba(255, 30, 66, 0.4)' },
-                        },
-                        scanline: {
-                            '0%': { transform: 'translateY(-100%)' },
-                            '100%': { transform: 'translateY(100%)' }
-                        },
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-4px)' }
-                        }
-                    }
-                }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>anhhaodev — Pro Sens Engine | Độ Nhạy & DPI Free Fire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#07080C',
+              900: '#0B0D14',
+              850: '#10131D',
+              800: '#161A27',
+            },
+            crimson: {
+              400: '#FF5C7C',
+              500: '#FF2A55',
+              600: '#E11D48',
+              700: '#BE123C',
+            },
+            cyber: {
+              300: '#67E8F9',
+              400: '#00E5FF',
+              500: '#06B6D4',
             }
+          }
         }
-    </script>
+      }
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
 
-    <style>
-        /* Custom Carbon & Cyberpunk Styling */
-        body {
-            background-color: #070709;
-            background-image: 
-                radial-gradient(circle at 15% 10%, rgba(255, 30, 66, 0.14) 0%, transparent 40%),
-                radial-gradient(circle at 85% 30%, rgba(217, 4, 41, 0.1) 0%, transparent 45%),
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
-            color: #f3f4f6;
-            overflow-x: hidden;
-        }
+    body {
+      background-color: #07080C;
+      background-image:
+        radial-gradient(ellipse 75% 45% at 50% -10%, rgba(255, 42, 85, 0.16), transparent 60%),
+        radial-gradient(ellipse 55% 40% at 92% 14%, rgba(0, 229, 255, 0.08), transparent 55%),
+        radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
 
-        /* Glassmorphism Card */
-        .cyber-card {
-            background: rgba(16, 16, 24, 0.78);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 30, 66, 0.28);
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.65);
-        }
+    /* Glassmorphism & Hairline Borders */
+    .glass-panel {
+      position: relative;
+      background: linear-gradient(180deg, rgba(16, 19, 29, 0.86) 0%, rgba(11, 13, 20, 0.92) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow:
+        0 24px 48px -24px rgba(0, 0, 0, 0.92),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+    }
 
-        .cyber-card-gold {
-            background: linear-gradient(145deg, rgba(26, 21, 14, 0.88), rgba(15, 15, 22, 0.9));
-            backdrop-filter: blur(14px);
-            border: 1px solid rgba(255, 183, 3, 0.45);
-            box-shadow: 0 8px 25px rgba(255, 183, 3, 0.12);
-        }
+    .glass-accent {
+      position: relative;
+      background: linear-gradient(160deg, rgba(255, 42, 85, 0.10) 0%, rgba(11, 13, 20, 0.94) 55%, rgba(0, 229, 255, 0.06) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 42, 85, 0.28);
+      box-shadow:
+        0 24px 48px -24px rgba(255, 42, 85, 0.25),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.09);
+      overflow: hidden;
+    }
 
-        /* Neon Text Glow */
-        .text-neon-red {
-            text-shadow: 0 0 12px rgba(255, 30, 66, 0.75), 0 0 28px rgba(255, 30, 66, 0.35);
-        }
+    /* Interactive Cursor Spotlight */
+    .spotlight-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        460px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(255, 42, 85, 0.10),
+        rgba(0, 229, 255, 0.04) 40%,
+        transparent 70%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      z-index: 0;
+    }
 
-        .text-neon-gold {
-            text-shadow: 0 0 10px rgba(255, 183, 3, 0.6);
-        }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
 
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0d0d12;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #ff1e42;
-            border-radius: 9999px;
-        }
+    .spotlight-card > * {
+      position: relative;
+      z-index: 1;
+    }
 
-        /* Animated Progress Bar Fill */
-        .sens-bar-fill {
-            background: linear-gradient(90deg, #9b001d 0%, #ff1e42 60%, #ff6b81 100%);
-            box-shadow: 0 0 14px rgba(255, 30, 66, 0.8);
-            transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-        }
+    /* Sensitivity Track & Gradient Fill */
+    .sens-track {
+      background: rgba(255, 255, 255, 0.055);
+      border-radius: 9999px;
+      overflow: hidden;
+      height: 7px;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+    }
 
-        /* Active Selection Pill */
-        .option-btn.active {
-            background: linear-gradient(135deg, rgba(255, 30, 66, 0.25), rgba(217, 4, 41, 0.12));
-            border-color: #ff1e42;
-            color: #ffffff;
-            box-shadow: 0 0 15px rgba(255, 30, 66, 0.35);
-        }
+    .sens-fill {
+      height: 100%;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #E11D48 0%, #FF2A55 48%, #FF7A45 78%, #00E5FF 100%);
+      box-shadow: 0 0 14px rgba(255, 42, 85, 0.45);
+      transition: width 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-        /* Dropdown suggestion list */
-        .device-dropdown-list {
-            max-height: 260px;
-            overflow-y: auto;
-        }
+    /* Active Quick Chip */
+    .chip-active {
+      background: rgba(255, 42, 85, 0.16);
+      border-color: rgba(255, 42, 85, 0.72);
+      color: #ff9cb0;
+      box-shadow: 0 0 18px -4px rgba(255, 42, 85, 0.5);
+    }
 
-        /* Subtle corner accents */
-        .corner-bracket {
-            position: relative;
-        }
-        .corner-bracket::before,
-        .corner-bracket::after {
-            content: '';
-            position: absolute;
-            width: 12px;
-            height: 12px;
-            border-color: #ff1e42;
-            pointer-events: none;
-        }
-        .corner-bracket::before {
-            top: -1px;
-            left: -1px;
-            border-top: 2px solid #ff1e42;
-            border-left: 2px solid #ff1e42;
-            border-top-left-radius: 0.75rem;
-        }
-        .corner-bracket::after {
-            bottom: -1px;
-            right: -1px;
-            border-bottom: 2px solid #ff1e42;
-            border-right: 2px solid #ff1e42;
-            border-bottom-right-radius: 0.75rem;
-        }
-    </style>
+    /* Radar / Pulse Animation for Fire Button */
+    @keyframes radarWave {
+      0% {
+        transform: scale(0.92);
+        opacity: 0.7;
+      }
+      100% {
+        transform: scale(1.65);
+        opacity: 0;
+      }
+    }
+
+    @keyframes coreBreath {
+      0%, 100% {
+        box-shadow: 0 0 14px rgba(255, 42, 85, 0.55), inset 0 0 10px rgba(255, 42, 85, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 22px rgba(0, 229, 255, 0.5), inset 0 0 14px rgba(0, 229, 255, 0.35);
+      }
+    }
+
+    .fire-radar-ring {
+      animation: radarWave 2.2s infinite cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .fire-core {
+      animation: coreBreath 2.6s infinite ease-in-out;
+    }
+
+    /* Range Slider Styling */
+    input[type="range"].fire-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.08);
+      height: 6px;
+      border-radius: 9999px;
+      outline: none;
+    }
+
+    input[type="range"].fire-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 17px;
+      height: 17px;
+      border-radius: 9999px;
+      background: #FF2A55;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 12px rgba(255, 42, 85, 0.85);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    input[type="range"].fire-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.16);
+      background: #00E5FF;
+      box-shadow: 0 0 14px rgba(0, 229, 255, 0.85);
+    }
+
+    /* Scrollbar */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #0B0D14;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #232838;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #FF2A55;
+    }
+  </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-neon-red selection:text-white">
+<body class="min-h-screen flex flex-col selection:bg-crimson-500 selection:text-white antialiased">
+  <!-- Floating Toast Feedback -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-xl bg-obsidian-800/95 backdrop-blur-xl border border-cyber-400/50 text-xs sm:text-sm font-medium text-white shadow-[0_12px_32px_rgba(0,0,0,0.85)] flex items-center gap-2.5"
+  >
+    <span class="w-2 h-2 rounded-full bg-cyber-400 shadow-[0_0_8px_#00E5FF]"></span>
+    <span id="toastText"></span>
+  </div>
 
-    <!-- Toast Notification Container -->
-    <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-3 pointer-events-none max-w-xs sm:max-w-sm"></div>
-
-    <!-- Top Brand Ribbon -->
-    <div class="w-full bg-gradient-to-r from-carbon-950 via-neon-crimson/25 to-carbon-950 border-b border-neon-red/30 py-2 px-4">
-        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs">
-            <div class="flex items-center gap-2">
-                <span class="inline-block w-2 h-2 rounded-full bg-neon-red animate-ping"></span>
-                <span class="font-orbitron font-bold tracking-wider text-neon-red">ANH HÀO DEV <span class="text-gray-400">x</span> FF PRO SENS</span>
-            </div>
-            <div class="flex items-center gap-3 text-gray-300 font-medium">
-                <span class="hidden sm:inline"><i class="fa-solid fa-crosshairs text-neon-red mr-1"></i>Hệ thống chuẩn OB Mới Nhất (Max 200)</span>
-                <span class="px-2 py-0.5 rounded-full bg-neon-red/20 border border-neon-red/40 text-neon-glow font-bold text-[11px]">OB48+ READY</span>
-            </div>
+  <!-- Brand Header: anhhaodev -->
+  <header class="w-full border-b border-white/[0.06] bg-obsidian-950/80 backdrop-blur-xl sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-15 py-3 flex items-center justify-between gap-3">
+      <!-- Brand Logo & Monogram -->
+      <a href="#" class="flex items-center gap-3 group focus:outline-none">
+        <div class="relative w-9 h-9 rounded-xl bg-gradient-to-br from-crimson-500 via-crimson-600 to-obsidian-850 p-[1px] shadow-[0_0_20px_-4px_rgba(255,42,85,0.65)] group-hover:shadow-[0_0_24px_-2px_rgba(0,229,255,0.6)] transition-shadow">
+          <div class="w-full h-full rounded-[11px] bg-obsidian-950 flex items-center justify-center relative overflow-hidden">
+            <!-- Precision Crosshair + Monogram A -->
+            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="8.5" stroke="rgba(255,42,85,0.55)" stroke-width="1.3" stroke-dasharray="3 2" />
+              <path d="M12 2V5M12 19V22M2 12H5M19 12H22" stroke="#00E5FF" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M8.5 16.5L12 7.5L15.5 16.5M9.7 13.8H14.3" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
         </div>
+
+        <div class="flex items-center gap-2.5">
+          <span class="font-display font-bold tracking-tight text-base sm:text-lg text-white">
+            anhhao<span class="text-crimson-500">dev</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-crimson-500/12 border border-crimson-500/30 font-mono text-[10px] font-bold tracking-wider text-crimson-400 uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-crimson-500 animate-pulse"></span>
+            PRO SENS ENGINE
+          </span>
+        </div>
+      </a>
+
+      <!-- Right Status Pills -->
+      <div class="flex items-center gap-2 text-xs">
+        <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/[0.03] border border-white/[0.07] font-mono text-[11px] text-zinc-400">
+          SCALE <strong class="text-zinc-200">0–200</strong>
+        </span>
+        <span class="px-2.5 py-1 rounded-lg bg-cyber-400/10 border border-cyber-400/25 font-mono text-[11px] font-semibold text-cyber-400">
+          iOS &amp; Android
+        </span>
+      </div>
     </div>
+  </header>
 
-    <!-- Hero Header -->
-    <header class="relative pt-8 pb-6 sm:pt-12 sm:pb-8 px-4 overflow-hidden">
-        <!-- Ambient Neon Orb -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[220px] bg-neon-red/20 blur-[110px] rounded-full pointer-events-none"></div>
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-5">
+    <!-- SECTION 1: Central Search Input, Aim Style & Quick Chips -->
+    <section class="glass-panel spotlight-card rounded-2xl p-5 sm:p-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
+        <div>
+          <h1 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-white">
+            Tra cứu <span class="text-crimson-500">Độ nhạy Full Đỏ</span> &amp; <span class="text-cyber-400">DPI Chuẩn</span>
+          </h1>
+          <p class="text-xs sm:text-sm text-zinc-400 mt-0.5">
+            Chọn hoặc gõ tên bất kỳ dòng máy iOS / Android nào để xuất ngay thông số kéo tâm và kích thước nút bắn.
+          </p>
+        </div>
 
-        <div class="max-w-5xl mx-auto text-center relative z-10">
-            <!-- Pro Badge -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-carbon-850/90 border border-neon-red/50 shadow-[0_0_20px_rgba(255,30,66,0.3)] mb-5 animate-float">
-                <i class="fa-solid fa-fire text-neon-red"></i>
-                <span class="font-orbitron text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-white">
-                    PRO SENSITIVITY GENERATOR 2026 - <span class="text-neon-red">FULL ĐỎ 99% HEADSHOT</span>
+        <!-- Aim Style Switcher (Cân bằng / One-Tap / Vũ khí sấy) -->
+        <div class="flex items-center gap-1.5 bg-obsidian-950/90 p-1 rounded-xl border border-white/[0.08] self-start lg:self-auto shrink-0">
+          <button
+            type="button"
+            data-style="balanced"
+            class="style-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer bg-crimson-500 text-white shadow-sm shadow-crimson-500/30"
+          >
+            Cân bằng
+          </button>
+          <button
+            type="button"
+            data-style="onetap"
+            class="style-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition cursor-pointer"
+          >
+            One-Tap
+          </button>
+          <button
+            type="button"
+            data-style="spray"
+            class="style-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition cursor-pointer"
+          >
+            Vũ khí sấy
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar + OS Selector -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1">
+          <!-- Search Icon -->
+          <div class="absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-500 pointer-events-none">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </div>
+
+          <input
+            id="deviceInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Nhập tên máy (VD: iPhone 15 Pro Max, Redmi Note 13, POCO X6 Pro, ROG Phone 8...)"
+            class="w-full h-12 pl-10 pr-24 rounded-xl bg-obsidian-950/95 border border-white/10 focus:border-crimson-500 focus:ring-2 focus:ring-crimson-500/20 text-sm sm:text-base text-white placeholder-zinc-500 outline-none transition"
+          />
+
+          <!-- Right Input Controls: Shortcut Hint + Clear Button -->
+          <div class="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
+            <kbd
+              id="shortcutBadge"
+              title="Nhấn phím / để nhập nhanh"
+              class="hidden sm:inline-flex items-center justify-center w-6 h-6 rounded-md bg-white/[0.05] border border-white/10 font-mono text-[11px] text-zinc-400 select-none"
+            >
+              /
+            </kbd>
+            <button
+              id="clearBtn"
+              type="button"
+              title="Xóa tên máy"
+              class="hidden px-2.5 py-1 rounded-lg text-xs font-medium text-zinc-400 hover:text-white hover:bg-white/10 transition cursor-pointer"
+            >
+              Xóa
+            </button>
+          </div>
+
+          <!-- Smart Autocomplete Dropdown -->
+          <div
+            id="suggestionsBox"
+            class="hidden absolute left-0 right-0 mt-1.5 z-40 rounded-xl bg-obsidian-900/95 backdrop-blur-2xl border border-white/15 shadow-[0_24px_48px_rgba(0,0,0,0.92)] max-h-72 overflow-y-auto custom-scroll divide-y divide-white/[0.05]"
+          ></div>
+        </div>
+
+        <!-- OS Filter Switcher -->
+        <div class="grid grid-cols-3 sm:flex rounded-xl bg-obsidian-950/95 p-1 border border-white/10 shrink-0">
+          <button
+            type="button"
+            data-os="auto"
+            class="os-btn px-3.5 py-2 sm:py-0 rounded-lg text-xs font-semibold transition cursor-pointer bg-white/10 text-white"
+          >
+            Tự động
+          </button>
+          <button
+            type="button"
+            data-os="ios"
+            class="os-btn px-3.5 py-2 sm:py-0 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition cursor-pointer"
+          >
+            iOS
+          </button>
+          <button
+            type="button"
+            data-os="android"
+            class="os-btn px-3.5 py-2 sm:py-0 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition cursor-pointer"
+          >
+            Android
+          </button>
+        </div>
+      </div>
+
+      <!-- Popular Quick Chips -->
+      <div class="mt-3.5 flex flex-wrap items-center gap-1.5">
+        <span class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold mr-1">Máy phổ biến:</span>
+        <div id="quickChips" class="flex flex-wrap gap-1.5"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Active Device Summary Bar -->
+    <section class="glass-panel spotlight-card rounded-2xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3.5">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <h2 id="activeDeviceName" class="font-display text-lg sm:text-xl font-bold text-white truncate">
+            iPhone 15 Pro Max
+          </h2>
+          <span
+            id="activePlatformBadge"
+            class="px-2.5 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-crimson-500/15 text-crimson-400 border border-crimson-500/35"
+          >
+            iOS • 120Hz
+          </span>
+          <span
+            id="activeMatchBadge"
+            class="px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-cyber-400/10 text-cyber-400 border border-cyber-400/25"
+          >
+            Hồ sơ chuẩn
+          </span>
+        </div>
+        <p id="activeDeviceNote" class="text-xs text-zinc-400 mt-1 truncate">
+          Apple A17 Pro • 6.7" Super Retina XDR 120Hz • Kiểu kéo tâm: Cân bằng
+        </p>
+      </div>
+
+      <button
+        id="copyAllBtn"
+        type="button"
+        class="h-10 px-4 rounded-xl bg-gradient-to-r from-crimson-500 to-crimson-600 hover:from-crimson-400 hover:to-crimson-500 active:scale-[0.98] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shrink-0 transition cursor-pointer shadow-lg shadow-crimson-500/25"
+      >
+        <svg id="copyAllIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </svg>
+        <span id="copyAllLabel">Sao chép toàn bộ</span>
+      </button>
+    </section>
+
+    <!-- SECTION 3: Balanced 2-Column Workspace (Left: 6 Sensitivities | Right: DPI & Fire Button Side-by-Side) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+      <!-- LEFT COLUMN (7/12): 6 Free Fire Sensitivities (0 - 200) -->
+      <div class="lg:col-span-7 glass-panel spotlight-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 pb-3.5 mb-4 border-b border-white/[0.06]">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-crimson-500 shadow-[0_0_8px_#FF2A55]"></span>
+              <h3 class="font-display text-sm sm:text-base font-bold text-white">
+                Độ nhạy trong game (0 – 200)
+              </h3>
+            </div>
+            <span class="text-[11px] text-zinc-400">Chạm từng hàng để copy lẻ</span>
+          </div>
+
+          <div id="sensList" class="space-y-3"></div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN (5/12): DPI / iOS Accessibility (Top) + Fire Button Simulator (Bottom) -->
+      <div class="lg:col-span-5 flex flex-col gap-5">
+        <!-- Top Right Card: Android DPI or iOS Gliding Cursor & Touch Accommodations -->
+        <div class="glass-accent spotlight-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between gap-2 mb-3.5">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-cyber-400 shadow-[0_0_8px_#00E5FF]"></span>
+              <span id="tuneEyebrow" class="font-mono text-xs uppercase tracking-wider text-cyber-400 font-bold">
+                iOS TRỢ NĂNG &amp; CON TRỎ
+              </span>
+            </div>
+            <button
+              id="copyTuneBtn"
+              type="button"
+              class="px-2.5 py-1 rounded-lg bg-white/[0.07] hover:bg-crimson-500/25 border border-white/10 hover:border-crimson-500/45 text-[11px] font-semibold text-zinc-200 transition cursor-pointer"
+            >
+              Copy thông số
+            </button>
+          </div>
+
+          <div id="tuneContent" class="space-y-3"></div>
+        </div>
+
+        <!-- Bottom Right Card: Fire Button (%) with Live Radar Simulator & +-5% Slider -->
+        <div class="glass-panel spotlight-card rounded-2xl p-5 sm:p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-crimson-500 shadow-[0_0_8px_#FF2A55]"></span>
+                <span class="font-mono text-xs uppercase tracking-wider text-crimson-400 font-bold">
+                  KÍCH THƯỚC NÚT BẮN
                 </span>
+              </div>
+              <button
+                id="copyFireBtn"
+                type="button"
+                class="px-2.5 py-1 rounded-lg bg-white/[0.07] hover:bg-crimson-500/25 border border-white/10 hover:border-crimson-500/45 text-[11px] font-semibold text-zinc-200 transition cursor-pointer"
+              >
+                Copy nút bắn
+              </button>
             </div>
 
-            <!-- Main Title -->
-            <h1 class="font-orbitron text-3xl sm:text-5xl md:text-6xl font-black tracking-tight text-white uppercase leading-tight mb-4">
-                ĐỘ NHẠY <span class="text-neon-red text-neon-red">FULL ĐỎ</span><br class="sm:hidden"> & DPI CHUẨN NHẤT
-            </h1>
-
-            <p class="max-w-2xl mx-auto text-gray-300 text-sm sm:text-base leading-relaxed">
-                Thuật toán tối ưu hóa <span class="text-white font-semibold">tần số quét màn hình (Hz)</span> & <span class="text-white font-semibold">độ trễ cảm ứng</span> chuyên sâu cho mọi dòng máy <span class="text-neon-glow font-semibold">iOS</span> và <span class="text-neon-glow font-semibold">Android</span>. Kéo tâm nhẹ, bám đầu cực dính, không rung tâm!
-            </p>
-
-            <!-- Quick Stats Strip -->
-            <div class="grid grid-cols-3 gap-2 sm:gap-4 max-w-xl mx-auto mt-6">
-                <div class="cyber-card rounded-xl py-2.5 px-3">
-                    <div class="font-orbitron text-lg sm:text-xl font-extrabold text-neon-red">250+</div>
-                    <div class="text-[11px] sm:text-xs text-gray-400">Dòng máy hỗ trợ</div>
-                </div>
-                <div class="cyber-card rounded-xl py-2.5 px-3">
-                    <div class="font-orbitron text-lg sm:text-xl font-extrabold text-neon-gold">0 - 200</div>
-                    <div class="text-[11px] sm:text-xs text-gray-400">Thang đo chuẩn FF</div>
-                </div>
-                <div class="cyber-card rounded-xl py-2.5 px-3">
-                    <div class="font-orbitron text-lg sm:text-xl font-extrabold text-neon-cyan">99.4%</div>
-                    <div class="text-[11px] sm:text-xs text-gray-400">Tỉ lệ ghim đầu</div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Workspace -->
-    <main class="flex-grow max-w-6xl w-full mx-auto px-4 pb-16 space-y-8">
-
-        <!-- Step 1 & 2: Device & Playstyle Configurator -->
-        <section class="cyber-card corner-bracket rounded-2xl p-5 sm:p-8">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-5 mb-6">
-                <div>
-                    <span class="text-xs font-orbitron uppercase tracking-widest text-neon-red font-bold">BƯỚC 01 // THIẾT LẬP THIẾT BỊ</span>
-                    <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Chọn Dòng Máy & Phong Cách Bắn</h2>
-                </div>
-
-                <!-- Saved Profiles Trigger -->
-                <button id="toggle-saved-btn" type="button" class="self-start sm:self-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-carbon-800 hover:bg-carbon-850 border border-white/15 hover:border-neon-gold/60 text-xs sm:text-sm font-semibold text-gray-200 transition">
-                    <i class="fa-solid fa-bookmark text-neon-gold"></i>
-                    <span>Cấu hình đã lưu (<span id="saved-count">0</span>)</span>
-                </button>
-            </div>
-
-            <!-- Saved Profiles Drawer (Collapsible) -->
-            <div id="saved-profiles-panel" class="hidden mb-6 p-4 rounded-xl bg-carbon-950/90 border border-neon-gold/30">
-                <div class="flex items-center justify-between mb-3">
-                    <h3 class="text-sm font-bold text-neon-gold flex items-center gap-2">
-                        <i class="fa-solid fa-star"></i> Danh Sách Độ Nhạy Đã Lưu Trên Máy
-                    </h3>
-                    <button id="close-saved-btn" type="button" class="text-gray-400 hover:text-white text-xs px-2 py-1">
-                        <i class="fa-solid fa-xmark"></i> Đóng
-                    </button>
-                </div>
-                <div id="saved-profiles-list" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                    <!-- Rendered via JS -->
-                </div>
-            </div>
-
-            <!-- OS Switcher Tabs -->
-            <div class="mb-6">
-                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2.5">1. Chọn Hệ Điều Hành</label>
-                <div class="grid grid-cols-2 gap-3 sm:gap-4 max-w-lg">
-                    <button type="button" id="os-ios-btn" onclick="selectOS('ios')" class="os-tab active flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-neon-red bg-neon-red/20 text-white font-bold transition-all cursor-pointer shadow-[0_0_20px_rgba(255,30,66,0.3)]">
-                        <i class="fa-brands fa-apple text-2xl"></i>
-                        <div class="text-left">
-                            <div class="font-orbitron text-sm sm:text-base font-extrabold leading-none">iOS</div>
-                            <div class="text-[11px] text-gray-300 mt-0.5">iPhone / iPad</div>
-                        </div>
-                    </button>
-
-                    <button type="button" id="os-android-btn" onclick="selectOS('android')" class="os-tab flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-white/10 bg-carbon-900/80 hover:border-white/30 text-gray-300 font-bold transition-all cursor-pointer">
-                        <i class="fa-brands fa-android text-2xl text-emerald-400"></i>
-                        <div class="text-left">
-                            <div class="font-orbitron text-sm sm:text-base font-extrabold leading-none">ANDROID</div>
-                            <div class="text-[11px] text-gray-400 mt-0.5">Tất cả các hãng</div>
-                        </div>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Brand Filter (Shown for Android, simplified for iOS) & Smart Device Search -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-6">
-                <!-- Brand Selector -->
-                <div class="lg:col-span-5">
-                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">
-                        2. Chọn Hãng Điện Thoại
-                    </label>
-                    <div id="brand-pills" class="flex flex-wrap gap-2">
-                        <!-- Dynamically populated brands -->
-                    </div>
-                </div>
-
-                <!-- Smart Device Search & Dropdown -->
-                <div class="lg:col-span-7 relative">
-                    <label for="device-search-input" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">
-                        3. Tìm & Chọn Chính Xác Dòng Máy <span class="text-neon-red">*</span>
-                    </label>
-                    <div class="relative">
-                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
-                            <i class="fa-solid fa-mobile-screen-button text-neon-red"></i>
-                        </div>
-                        <input 
-                            type="text" 
-                            id="device-search-input" 
-                            autocomplete="off"
-                            placeholder="Gõ tên máy (VD: iPhone 13 Pro Max, Redmi Note 13, Samsung S24...)" 
-                            class="w-full pl-11 pr-10 py-3.5 rounded-xl bg-carbon-950 border border-white/15 focus:border-neon-red focus:ring-2 focus:ring-neon-red/30 text-white placeholder-gray-500 text-sm sm:text-base font-medium outline-none transition"
-                        >
-                        <button type="button" id="clear-search-btn" class="hidden absolute inset-y-0 right-0 pr-3.5 flex items-center text-gray-400 hover:text-white">
-                            <i class="fa-solid fa-circle-xmark"></i>
-                        </button>
-                    </div>
-
-                    <!-- Selected Device Chip Indicator -->
-                    <div id="selected-device-badge" class="mt-2.5 flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-lg bg-neon-red/10 border border-neon-red/30 text-xs">
-                        <div class="flex items-center gap-2">
-                            <span class="text-neon-red font-bold"><i class="fa-solid fa-check-circle"></i> Đã chọn:</span>
-                            <span id="selected-device-name" class="text-white font-bold">iPhone 13 Pro Max</span>
-                        </div>
-                        <span id="selected-device-quick-spec" class="text-gray-300 font-rajdhani font-bold text-sm">120Hz ProMotion • 240Hz Touch</span>
-                    </div>
-
-                    <!-- Dropdown List -->
-                    <div id="device-dropdown" class="hidden absolute left-0 right-0 mt-1.5 z-40 rounded-xl bg-carbon-900 border border-neon-red/50 shadow-2xl device-dropdown-list divide-y divide-white/5">
-                        <!-- Rendered via JS -->
-                    </div>
-                </div>
-            </div>
-
-            <!-- Playstyle & Swipe Feel -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-white/10">
-                <!-- Weapon / Playstyle -->
-                <div>
-                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2.5">
-                        4. Vũ Khí Chính / Phong Cách Bắn
-                    </label>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="weapon-options">
-                        <button type="button" data-weapon="all" class="option-btn active p-2.5 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-CROSSHAIRS text-neon-red"></i> Toàn Diện
-                            </div>
-                            <div class="text-[10px] text-gray-400 mt-0.5">Mọi loại súng</div>
-                        </button>
-
-                        <button type="button" data-weapon="smg" class="option-btn p-2.5 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-bolt text-neon-gold"></i> Tiểu Liên (SMG)
-                            </div>
-                            <div class="text-[10px] text-gray-400 mt-0.5">MP40, UMP, Thompson</div>
-                        </button>
-
-                        <button type="button" data-weapon="ar" class="option-btn p-2.5 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-gun text-neon-cyan"></i> Súng Trường
-                            </div>
-                            <div class="text-[10px] text-gray-400 mt-0.5">AK, SCAR, Woodpecker</div>
-                        </button>
-
-                        <button type="button" data-weapon="shotgun" class="option-btn p-2.5 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-burst text-orange-400"></i> Shotgun One-Shot
-                            </div>
-                            <div class="text-[10px] text-gray-400 mt-0.5">M1887, M1014, MAC10</div>
-                        </button>
-
-                        <button type="button" data-weapon="sniper" class="option-btn p-2.5 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer sm:col-span-2">
-                            <div class="text-xs font-bold text-white flex items-center gap-1.5">
-                                <i class="fa-solid fa-bullseye text-purple-400"></i> Bắn Tỉa / Tầm Xa
-                            </div>
-                            <div class="text-[10px] text-gray-400 mt-0.5">AWM, M82B, SKS, AC80</div>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Swipe Feel -->
-                <div>
-                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2.5">
-                        5. Cảm Giác Vuốt Tâm Của Bạn
-                    </label>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="swipe-options">
-                        <button type="button" data-swipe="light" class="option-btn p-3 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white"><i class="fa-solid fa-feather text-neon-cyan mr-1"></i> Vuốt Nhẹ</div>
-                            <div class="text-[11px] text-gray-400 mt-1">Đẩy nhẹ ngón tay là bay lên đầu</div>
-                        </button>
-
-                        <button type="button" data-swipe="medium" class="option-btn active p-3 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white"><i class="fa-solid fa-scale-balanced text-neon-gold mr-1"></i> Trung Bình</div>
-                            <div class="text-[11px] text-gray-400 mt-1">Cân bằng, ổn định mọi cự ly</div>
-                        </button>
-
-                        <button type="button" data-swipe="heavy" class="option-btn p-3 rounded-xl border border-white/15 bg-carbon-900/70 text-left transition cursor-pointer">
-                            <div class="text-xs font-bold text-white"><i class="fa-solid fa-fire-flame-curved text-neon-red mr-1"></i> Vuốt Mạnh</div>
-                            <div class="text-[11px] text-gray-400 mt-1">Kéo dứt khoát, chống lố đầu</div>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Generate CTA Button -->
-            <div class="mt-8 flex flex-col items-center">
-                <button 
-                    id="generate-btn" 
-                    type="button"
-                    class="w-full sm:w-auto sm:min-w-[360px] py-4 px-8 rounded-2xl bg-gradient-to-r from-neon-crimson via-neon-red to-rose-600 hover:from-neon-red hover:to-rose-500 text-white font-orbitron font-black text-base sm:text-lg tracking-wider uppercase animate-pulse-glow transition-all transform active:scale-95 flex items-center justify-center gap-3 cursor-pointer shadow-xl"
+            <div class="flex items-center gap-4">
+              <!-- Live Radar / Pulse Fire Button Visual -->
+              <div class="w-22 h-22 w-[88px] h-[88px] rounded-2xl bg-obsidian-950/95 border border-white/10 flex items-center justify-center shrink-0 relative overflow-hidden">
+                <div class="absolute inset-2 rounded-xl border border-dashed border-white/[0.07] pointer-events-none"></div>
+                <div
+                  id="fireRadarRing"
+                  class="fire-radar-ring absolute rounded-full border border-crimson-500/60 pointer-events-none"
+                  style="width: 42px; height: 42px;"
+                ></div>
+                <div
+                  id="fireButtonCircle"
+                  class="fire-core relative rounded-full bg-gradient-to-br from-crimson-500/40 to-crimson-700/30 border-2 border-crimson-500 flex items-center justify-center font-mono text-[10px] font-extrabold text-white transition-all duration-200 select-none"
+                  style="width: 42px; height: 42px;"
                 >
-                    <i class="fa-solid fa-crosshairs text-xl"></i>
-                    <span>TẠO THÔNG SỐ FULL ĐỎ NGAY</span>
+                  FIRE
+                </div>
+              </div>
+
+              <div class="min-w-0 flex-1">
+                <div class="flex items-baseline gap-2">
+                  <span id="fireButtonVal" class="font-mono text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    44%
+                  </span>
+                  <span
+                    id="fireDeltaBadge"
+                    class="hidden px-1.5 py-0.5 rounded bg-cyber-400/15 border border-cyber-400/30 text-cyber-400 font-mono text-[10px] font-bold"
+                  >
+                    +0%
+                  </span>
+                </div>
+                <div id="fireButtonTag" class="text-xs font-semibold text-crimson-400 mt-0.5">
+                  Kéo nhanh &amp; thoát đầu
+                </div>
+                <p id="fireButtonTip" class="text-[11px] text-zinc-400 mt-1 leading-relaxed">
+                  Nút bắn gọn giúp vuốt lướt nhẹ, hạn chế khựng khi kéo tâm nhanh.
+                </p>
+              </div>
+            </div>
+
+            <!-- +-5% Fine-Tune Slider -->
+            <div class="mt-5 pt-4 border-t border-white/[0.06]">
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="text-zinc-400">Tinh chỉnh theo cỡ ngón tay (±5%)</span>
+                <button
+                  id="resetFireBtn"
+                  type="button"
+                  class="text-cyber-400 hover:text-cyber-300 font-semibold transition cursor-pointer"
+                >
+                  Đặt lại
                 </button>
-                <p class="text-[11px] text-gray-400 mt-2.5">
-                    <i class="fa-solid fa-shield-halved text-emerald-400 mr-1"></i> 100% An toàn tài khoản • Không can thiệp file game
-                </p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span id="fireMinLabel" class="font-mono text-[11px] text-zinc-500">39%</span>
+                <input
+                  id="fireSlider"
+                  type="range"
+                  min="-5"
+                  max="5"
+                  step="1"
+                  value="0"
+                  class="fire-slider flex-1"
+                />
+                <span id="fireMaxLabel" class="font-mono text-[11px] text-zinc-500">49%</span>
+              </div>
             </div>
-        </section>
+          </div>
 
-        <!-- Simulated Hardware Analysis Loading Overlay -->
-        <section id="loading-panel" class="hidden cyber-card rounded-2xl p-8 text-center relative overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-neon-red/10 to-transparent animate-scanline pointer-events-none"></div>
-            <div class="max-w-md mx-auto space-y-4">
-                <div class="w-16 h-16 mx-auto rounded-2xl bg-neon-red/15 border border-neon-red flex items-center justify-center">
-                    <i class="fa-solid fa-microchip text-3xl text-neon-red animate-spin"></i>
-                </div>
-                <h3 class="font-orbitron text-lg sm:text-xl font-bold text-white tracking-wide">
-                    ĐANG PHÂN TÍCH PHẦN CỨNG MÁY...
-                </h3>
-                <p id="loading-status-text" class="text-xs sm:text-sm text-neon-glow font-medium">
-                    Đang đo tần số quét màn hình (Hz) & Touch Sampling Rate...
-                </p>
-                <div class="w-full h-2.5 bg-carbon-950 rounded-full overflow-hidden border border-white/10">
-                    <div id="loading-progress-bar" class="h-full bg-gradient-to-r from-neon-crimson to-neon-red transition-all duration-200" style="width: 10%"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Step 3: Results Display Area -->
-        <section id="results-section" class="space-y-6">
-            <!-- Hardware Spec Banner -->
-            <div class="cyber-card rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-l-4 border-l-neon-red">
-                <div class="flex items-center gap-3.5">
-                    <div class="w-12 h-12 rounded-xl bg-neon-red/15 border border-neon-red/40 flex items-center justify-center shrink-0">
-                        <i id="res-os-icon" class="fa-brands fa-apple text-2xl text-white"></i>
-                    </div>
-                    <div>
-                        <div class="flex flex-wrap items-center gap-2">
-                            <span class="text-[11px] font-orbitron uppercase px-2 py-0.5 rounded bg-neon-red text-white font-bold">CẤU HÌNH CHUẨN</span>
-                            <h3 id="res-device-title" class="text-lg sm:text-xl font-extrabold text-white">iPhone 13 Pro Max</h3>
-                        </div>
-                        <p id="res-playstyle-summary" class="text-xs text-gray-400 mt-0.5">Phong cách: Toàn Diện • Cảm giác vuốt: Trung Bình</p>
-                    </div>
-                </div>
-
-                <!-- Detected Hardware Badges -->
-                <div class="grid grid-cols-3 gap-2 w-full md:w-auto text-center">
-                    <div class="px-3 py-2 rounded-xl bg-carbon-950/90 border border-white/10">
-                        <div class="text-[10px] text-gray-400 uppercase">Màn hình</div>
-                        <div id="res-screen-spec" class="font-rajdhani font-bold text-sm text-white">6.7" OLED</div>
-                    </div>
-                    <div class="px-3 py-2 rounded-xl bg-carbon-950/90 border border-neon-red/30">
-                        <div class="text-[10px] text-gray-400 uppercase">Tần số quét</div>
-                        <div id="res-hz-spec" class="font-rajdhani font-bold text-sm text-neon-red">120Hz</div>
-                    </div>
-                    <div class="px-3 py-2 rounded-xl bg-carbon-950/90 border border-neon-cyan/30">
-                        <div class="text-[10px] text-gray-400 uppercase">Cảm ứng</div>
-                        <div id="res-touch-spec" class="font-rajdhani font-bold text-sm text-neon-cyan">240Hz</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Main Sensitivity & DPI Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-
-                <!-- Left 7 Cols: 6 Neon Red Sensitivity Sliders (0 - 200) -->
-                <div class="lg:col-span-7 cyber-card corner-bracket rounded-2xl p-5 sm:p-7">
-                    <div class="flex items-center justify-between mb-5">
-                        <div>
-                            <span class="text-[11px] font-orbitron text-neon-red font-bold uppercase tracking-widest">IN-GAME SENSITIVITY</span>
-                            <h3 class="text-lg sm:text-xl font-bold text-white">Bảng Độ Nhạy Kéo Tâm (0 - 200)</h3>
-                        </div>
-                        <span class="px-2.5 py-1 rounded-lg bg-neon-red/15 border border-neon-red/40 text-xs font-orbitron font-bold text-neon-glow">
-                            FULL ĐỎ
-                        </span>
-                    </div>
-
-                    <div class="space-y-4" id="sensitivity-bars-container">
-                        <!-- 1. General -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-eye text-neon-red w-4"></i> Nhìn xung quanh (General)
-                                </span>
-                                <span id="val-general" class="font-orbitron text-xl font-black text-neon-red text-neon-red">194</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-general" class="h-full rounded-full sens-bar-fill" style="width: 97%"></div>
-                            </div>
-                        </div>
-
-                        <!-- 2. Red Dot -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-bullseye text-neon-red w-4"></i> Red Dot (Ống ngắm hồng tâm)
-                                </span>
-                                <span id="val-reddot" class="font-orbitron text-xl font-black text-neon-red text-neon-red">188</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-reddot" class="h-full rounded-full sens-bar-fill" style="width: 94%"></div>
-                            </div>
-                        </div>
-
-                        <!-- 3. 2x Scope -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-magnifying-glass-plus text-neon-red w-4"></i> Ống ngắm 2x (2x Scope)
-                                </span>
-                                <span id="val-2x" class="font-orbitron text-xl font-black text-neon-red text-neon-red">182</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-2x" class="h-full rounded-full sens-bar-fill" style="width: 91%"></div>
-                            </div>
-                        </div>
-
-                        <!-- 4. 4x Scope -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-crosshairs text-neon-red w-4"></i> Ống ngắm 4x (4x Scope)
-                                </span>
-                                <span id="val-4x" class="font-orbitron text-xl font-black text-neon-red text-neon-red">176</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-4x" class="h-full rounded-full sens-bar-fill" style="width: 88%"></div>
-                            </div>
-                        </div>
-
-                        <!-- 5. Sniper Scope -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-location-crosshairs text-neon-red w-4"></i> Ống ngắm bắn tỉa (Sniper)
-                                </span>
-                                <span id="val-sniper" class="font-orbitron text-xl font-black text-neon-red text-neon-red">115</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-sniper" class="h-full rounded-full sens-bar-fill" style="width: 57.5%"></div>
-                            </div>
-                        </div>
-
-                        <!-- 6. Free Look -->
-                        <div class="p-3.5 rounded-xl bg-carbon-950/80 border border-white/5 hover:border-neon-red/40 transition">
-                            <div class="flex justify-between items-center mb-2">
-                                <span class="text-sm font-bold text-gray-100 flex items-center gap-2">
-                                    <i class="fa-solid fa-compass text-neon-red w-4"></i> Nhìn tự do (Free Look)
-                                </span>
-                                <span id="val-freelook" class="font-orbitron text-xl font-black text-neon-red text-neon-red">165</span>
-                            </div>
-                            <div class="w-full h-3 bg-carbon-850 rounded-full overflow-hidden p-0.5 border border-white/10">
-                                <div id="bar-freelook" class="h-full rounded-full sens-bar-fill" style="width: 82.5%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right 5 Cols: Gold Highlight Cards (Fire Button, DPI / iOS Cursor, Pointer Speed) -->
-                <div class="lg:col-span-5 flex flex-col gap-4">
-
-                    <!-- Card 1: Fire Button Size -->
-                    <div class="cyber-card-gold rounded-2xl p-5 relative overflow-hidden">
-                        <div class="flex items-start justify-between gap-3">
-                            <div>
-                                <span class="text-[11px] font-orbitron uppercase tracking-wider text-neon-gold font-bold">HUD CONTROL</span>
-                                <h4 class="text-base font-bold text-white mt-0.5">Kích Thước Nút Bắn</h4>
-                            </div>
-                            <div class="text-right">
-                                <span id="res-fire-btn" class="font-orbitron text-3xl font-black text-neon-gold text-neon-gold">45%</span>
-                            </div>
-                        </div>
-
-                        <!-- Visual Fire Button Preview -->
-                        <div class="mt-4 p-3 rounded-xl bg-black/50 border border-neon-gold/25 flex items-center gap-4">
-                            <div class="relative w-14 h-14 rounded-full border-2 border-dashed border-neon-gold/50 flex items-center justify-center shrink-0">
-                                <div id="fire-btn-visual" class="rounded-full bg-gradient-to-tr from-neon-crimson to-neon-gold flex items-center justify-center shadow-[0_0_15px_rgba(255,183,3,0.6)] transition-all duration-500" style="width: 28px; height: 28px;">
-                                    <i class="fa-solid fa-crosshairs text-white text-xs"></i>
-                                </div>
-                            </div>
-                            <div class="text-xs text-gray-300 leading-relaxed">
-                                <div class="font-bold text-neon-gold mb-0.5"><i class="fa-solid fa-up-long mr-1"></i> Kỹ thuật kéo tâm:</div>
-                                <span id="res-fire-tip">Đặt nút bắn thấp ngang mức thanh máu/vũ khí. Vuốt chữ J nhẹ khi địch ở gần, vuốt thẳng dứt khoát ở tầm trung.</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: DPI (Android) OR Gliding Cursor & Touch Accommodations (iOS) -->
-                    <div class="cyber-card-gold rounded-2xl p-5">
-                        <div class="flex items-start justify-between gap-3">
-                            <div>
-                                <span id="res-dpi-badge" class="text-[11px] font-orbitron uppercase tracking-wider text-neon-gold font-bold">IOS TOUCH SYSTEM</span>
-                                <h4 id="res-dpi-title" class="text-base font-bold text-white mt-0.5">Con Trỏ Trượt (Gliding Cursor)</h4>
-                            </div>
-                            <div class="text-right">
-                                <span id="res-dpi-value" class="font-orbitron text-2xl sm:text-3xl font-black text-neon-gold text-neon-gold">115</span>
-                            </div>
-                        </div>
-
-                        <div id="res-dpi-details" class="mt-3 p-3 rounded-xl bg-black/50 border border-neon-gold/25 text-xs text-gray-300 space-y-1.5">
-                            <!-- Populated dynamically for iOS vs Android -->
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Pointer Speed & Graphics -->
-                    <div class="cyber-card-gold rounded-2xl p-5">
-                        <div class="flex items-center justify-between">
-                            <div>
-                                <span class="text-[11px] font-orbitron uppercase tracking-wider text-neon-gold font-bold">SYSTEM RESPONSE</span>
-                                <h4 class="text-base font-bold text-white mt-0.5">Tốc Độ Con Trỏ & FPS</h4>
-                            </div>
-                            <span id="res-pointer-speed" class="px-3 py-1 rounded-lg bg-neon-gold/20 border border-neon-gold/50 font-orbitron font-extrabold text-sm text-neon-gold">
-                                TỐI ĐA (100%)
-                            </span>
-                        </div>
-                        <p id="res-fps-advice" class="text-xs text-gray-300 mt-2.5 leading-relaxed">
-                            Bật <strong class="text-white">FPS Cao (High FPS)</strong> trong cài đặt đồ họa Free Fire để tâm mượt và không bị khựng khung hình khi giao tranh.
-                        </p>
-                    </div>
-
-                    <!-- Action Buttons: Copy & Save -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-auto pt-1">
-                        <button id="copy-all-btn" type="button" class="py-3.5 px-4 rounded-xl bg-neon-red hover:bg-neon-glow text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,30,66,0.4)] transition cursor-pointer">
-                            <i class="fa-solid fa-copy"></i>
-                            <span>SAO CHÉP THÔNG SỐ</span>
-                        </button>
-
-                        <button id="save-profile-btn" type="button" class="py-3.5 px-4 rounded-xl bg-carbon-800 hover:bg-carbon-850 border border-neon-gold/60 text-neon-gold font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
-                            <i class="fa-solid fa-bookmark"></i>
-                            <span>LƯU YÊU THÍCH</span>
-                        </button>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- Step 4: Pro Guides & Accordion Tutorials -->
-        <section class="cyber-card rounded-2xl p-5 sm:p-8">
-            <div class="mb-6">
-                <span class="text-xs font-orbitron uppercase tracking-widest text-neon-red font-bold">PRO ACADEMY // HƯỚNG DẪN CHI TIẾT</span>
-                <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Bí Kíp Cài Đặt & Kéo Tâm Full Đỏ 2026</h2>
-            </div>
-
-            <div class="space-y-3" id="accordion-container">
-                <!-- Accordion 1 -->
-                <div class="rounded-xl border border-white/10 bg-carbon-950/70 overflow-hidden">
-                    <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-white hover:text-neon-red transition cursor-pointer">
-                        <span class="flex items-center gap-3">
-                            <i class="fa-brands fa-android text-emerald-400 text-lg"></i>
-                            Hướng dẫn chỉnh DPI (Độ rộng tối thiểu) trên Android an toàn 100%
-                        </span>
-                        <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content hidden px-5 pb-4 text-xs sm:text-sm text-gray-300 space-y-2 border-t border-white/5 pt-3 leading-relaxed">
-                        <p><strong class="text-white">Bước 1:</strong> Vào <span class="text-neon-gold">Cài đặt (Settings)</span> &rarr; <span class="text-neon-gold">Giới thiệu về điện thoại</span> &rarr; Chạm liên tục 7 lần vào <span class="text-white font-semibold">Số hiệu bản tạo (Build Number)</span> hoặc <span class="text-white font-semibold">Phiên bản MIUI/HyperOS</span> để bật <em>Tùy chọn nhà phát triển</em>.</p>
-                        <p><strong class="text-white">Bước 2:</strong> Quay lại Cài đặt &rarr; Cài đặt bổ sung / Hệ thống &rarr; <span class="text-neon-gold">Tùy chọn nhà phát triển (Developer Options)</span>.</p>
-                        <p><strong class="text-white">Bước 3:</strong> Kéo xuống mục Vẽ (Drawing), tìm dòng <span class="text-neon-red font-bold">Độ rộng tối thiểu (Smallest Width)</span> và nhập đúng chỉ số DPI hệ thống gợi ý ở trên.</p>
-                        <p class="p-2.5 rounded-lg bg-neon-red/10 border border-neon-red/30 text-neon-glow text-xs">
-                            <i class="fa-solid fa-triangle-exclamation mr-1"></i> <strong>Lưu ý an toàn:</strong> Không nên chỉnh DPI vượt quá 700 trên các dòng máy Samsung / Xiaomi / Oppo đời cũ để tránh lỗi giao diện hệ thống hoặc treo máy.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Accordion 2 -->
-                <div class="rounded-xl border border-white/10 bg-carbon-950/70 overflow-hidden">
-                    <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-white hover:text-neon-red transition cursor-pointer">
-                        <span class="flex items-center gap-3">
-                            <i class="fa-brands fa-apple text-white text-lg"></i>
-                            Hướng dẫn bật Con trỏ trượt & Chạm thích nghi trên iOS (iPhone / iPad)
-                        </span>
-                        <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content hidden px-5 pb-4 text-xs sm:text-sm text-gray-300 space-y-2 border-t border-white/5 pt-3 leading-relaxed">
-                        <p>Vì iOS không cho chỉnh DPI trực tiếp như Android, cao thủ iPhone sử dụng bộ đôi tính năng trợ năng sau để tăng độ nhạy cảm ứng:</p>
-                        <p><strong class="text-white">1. Con trỏ trượt (Gliding Cursor):</strong> Vào <span class="text-neon-gold">Cài đặt &rarr; Trợ năng &rarr; Điều khiển công tắc</span> &rarr; Chọn <span class="text-white font-semibold">Kiểu con trỏ trượt: Chính xác (Precise)</span> và chỉnh <span class="text-neon-red font-bold">Tốc độ con trỏ trượt</span> theo thông số gợi ý (thường từ 105 - 120).</p>
-                        <p><strong class="text-white">2. Chạm thích nghi (Touch Accommodations):</strong> Vào <span class="text-neon-gold">Cài đặt &rarr; Trợ năng &rarr; Cảm ứng &rarr; Thích nghi cảm ứng</span> &rarr; Bật lên và đặt <em>Thời gian giữ</em> ở mức tối thiểu (0.10 giây).</p>
-                        <p><strong class="text-white">3. Haptic Touch:</strong> Đặt ở mức <span class="text-neon-cyan font-semibold">Nhanh (Fast)</span> để phản hồi vuốt đầu tiên tức thì.</p>
-                    </div>
-                </div>
-
-                <!-- Accordion 3 -->
-                <div class="rounded-xl border border-white/10 bg-carbon-950/70 overflow-hidden">
-                    <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-white hover:text-neon-red transition cursor-pointer">
-                        <span class="flex items-center gap-3">
-                            <i class="fa-solid fa-crosshairs text-neon-red text-lg"></i>
-                            Mẹo kéo tâm Full Đỏ 99% Headshot không bị lố đầu (Over-drag)
-                        </span>
-                        <i class="fa-solid fa-chevron-down text-xs text-gray-400 transition-transform duration-300"></i>
-                    </button>
-                    <div class="accordion-content hidden px-5 pb-4 text-xs sm:text-sm text-gray-300 space-y-2 border-t border-white/5 pt-3 leading-relaxed">
-                        <ul class="list-disc pl-5 space-y-1.5">
-                            <li><strong class="text-white">Cự ly gần (0 - 10m):</strong> Đặt tâm dưới chân hoặc ngang ngực địch, kéo nút bắn theo hình <span class="text-neon-gold font-bold">chữ J ngược hoặc chữ U</span> thật nhanh.</li>
-                            <li><strong class="text-white">Cự ly trung bình (10 - 30m):</strong> Đặt tâm ngang vai/cổ, vuốt thẳng đứng lên trên với lực vừa phải. Nếu đạn bay qua đầu, hãy giảm <em>Nhìn xung quanh</em> xuống 3-5 đơn vị.</li>
-                            <li><strong class="text-white">Cự ly xa (30m+):</strong> Bật ống ngắm (Red Dot / 2x / 4x) và kéo nhẹ từng nhịp 3-4 viên (burst fire) để tâm không bị nở to.</li>
-                            <li><strong class="text-white">Vệ sinh màn hình & bao tay:</strong> Mồ hôi tay làm tăng ma sát khiến lực vuốt không đều; sử dụng bao tay chơi game giúp độ nhạy ổn định tuyệt đối.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-white/10 bg-carbon-950/95 py-8 px-4">
-        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-            <div>
-                <div class="font-orbitron font-black text-base sm:text-lg text-white tracking-wider">
-                    ANH HÀO DEV <span class="text-neon-red">x</span> FF PRO SENS
-                </div>
-                <p class="text-xs text-gray-400 mt-1">
-                    Nền tảng tối ưu hóa độ nhạy kéo tâm Free Fire, DPI & HUD Esports hàng đầu 2026.
-                </p>
-            </div>
-            <div class="text-xs text-gray-500">
-                <p>&copy; 2026 Anh Hào Dev. Thiết kế chuẩn Esports Cyberpunk.</p>
-                <p class="mt-0.5 text-gray-600">Dữ liệu tối ưu theo thông số phần cứng & phiên bản OB mới nhất.</p>
-            </div>
+          <div class="mt-4 pt-3.5 border-t border-white/[0.06] flex items-center justify-between text-xs">
+            <span class="text-zinc-400">Cài đặt đồ họa:</span>
+            <span id="graphicsAdvice" class="font-semibold text-zinc-200">FPS Cao • Siêu mượt</span>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <!-- Application Logic -->
-    <script>
-        // =========================================================================
-        // 1. COMPREHENSIVE DEVICE DATABASE (iOS & ALL MAJOR ANDROID BRANDS)
-        // =========================================================================
-        const DEVICE_DATABASE = [
-            // --- iOS (iPhone & iPad) ---
-            { id: 'ip-17pm', os: 'ios', brand: 'Apple', name: 'iPhone 17 Pro Max', screen: '6.9" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-17p', os: 'ios', brand: 'Apple', name: 'iPhone 17 Pro', screen: '6.3" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-17', os: 'ios', brand: 'Apple', name: 'iPhone 17 / 17 Air', screen: '6.1" OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-16pm', os: 'ios', brand: 'Apple', name: 'iPhone 16 Pro Max', screen: '6.9" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-16p', os: 'ios', brand: 'Apple', name: 'iPhone 16 Pro', screen: '6.3" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-16pl', os: 'ios', brand: 'Apple', name: 'iPhone 16 Plus', screen: '6.7" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-16', os: 'ios', brand: 'Apple', name: 'iPhone 16', screen: '6.1" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-15pm', os: 'ios', brand: 'Apple', name: 'iPhone 15 Pro Max', screen: '6.7" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-15p', os: 'ios', brand: 'Apple', name: 'iPhone 15 Pro', screen: '6.1" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-15pl', os: 'ios', brand: 'Apple', name: 'iPhone 15 Plus', screen: '6.7" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-15', os: 'ios', brand: 'Apple', name: 'iPhone 15', screen: '6.1" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-14pm', os: 'ios', brand: 'Apple', name: 'iPhone 14 Pro Max', screen: '6.7" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-14p', os: 'ios', brand: 'Apple', name: 'iPhone 14 Pro', screen: '6.1" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-14pl', os: 'ios', brand: 'Apple', name: 'iPhone 14 Plus', screen: '6.7" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-14', os: 'ios', brand: 'Apple', name: 'iPhone 14', screen: '6.1" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-13pm', os: 'ios', brand: 'Apple', name: 'iPhone 13 Pro Max', screen: '6.7" OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-13p', os: 'ios', brand: 'Apple', name: 'iPhone 13 Pro', screen: '6.1" OLED', hz: 120, touchHz: 240, tier: 'flagship' },
-            { id: 'ip-13', os: 'ios', brand: 'Apple', name: 'iPhone 13 / 13 Mini', screen: '6.1" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-12pm', os: 'ios', brand: 'Apple', name: 'iPhone 12 Pro Max', screen: '6.7" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-12p', os: 'ios', brand: 'Apple', name: 'iPhone 12 / 12 Pro', screen: '6.1" OLED', hz: 60, touchHz: 120, tier: 'high' },
-            { id: 'ip-11pm', os: 'ios', brand: 'Apple', name: 'iPhone 11 Pro Max', screen: '6.5" OLED', hz: 60, touchHz: 120, tier: 'mid' },
-            { id: 'ip-11p', os: 'ios', brand: 'Apple', name: 'iPhone 11 Pro', screen: '5.8" OLED', hz: 60, touchHz: 120, tier: 'mid' },
-            { id: 'ip-11', os: 'ios', brand: 'Apple', name: 'iPhone 11', screen: '6.1" LCD', hz: 60, touchHz: 120, tier: 'mid' },
-            { id: 'ip-xsm', os: 'ios', brand: 'Apple', name: 'iPhone XS Max', screen: '6.5" OLED', hz: 60, touchHz: 120, tier: 'mid' },
-            { id: 'ip-x', os: 'ios', brand: 'Apple', name: 'iPhone X / XS / XR', screen: '5.8" OLED', hz: 60, touchHz: 120, tier: 'mid' },
-            { id: 'ip-8p', os: 'ios', brand: 'Apple', name: 'iPhone 8 Plus', screen: '5.5" Retina', hz: 60, touchHz: 120, tier: 'low' },
-            { id: 'ip-7p', os: 'ios', brand: 'Apple', name: 'iPhone 7 / 7 Plus', screen: '5.5" Retina', hz: 60, touchHz: 120, tier: 'low' },
-            { id: 'ipad-pro', os: 'ios', brand: 'iPad', name: 'iPad Pro M1 / M2 / M4', screen: '11"-13" ProMotion', hz: 120, touchHz: 240, tier: 'tablet' },
-            { id: 'ipad-air', os: 'ios', brand: 'iPad', name: 'iPad Air / iPad Mini 6-7', screen: '8.3"-11" Liquid', hz: 60, touchHz: 120, tier: 'tablet' },
+  <!-- Minimalist Footer: anhhaodev • anhhaodev.click -->
+  <footer class="border-t border-white/[0.06] py-4 px-4 sm:px-6 text-xs text-zinc-500 bg-obsidian-950/60">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span>Tối ưu hóa độ nhạy &amp; cảm ứng màn hình Free Fire — Tinh chỉnh ±3 theo lực vuốt cá nhân.</span>
+      <span class="font-mono text-zinc-300 font-semibold tracking-tight">
+        <span class="text-crimson-500">anhhaodev</span> • anhhaodev.click
+      </span>
+    </div>
+  </footer>
 
-            // --- ANDROID: SAMSUNG ---
-            { id: 'ss-s25u', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy S25 Ultra', screen: '6.9" AMOLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 580 },
-            { id: 'ss-s24u', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy S24 Ultra', screen: '6.8" AMOLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 580 },
-            { id: 'ss-s23u', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy S23 / S22 Ultra', screen: '6.8" AMOLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 560 },
-            { id: 'ss-s21', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy S21 / S21 FE', screen: '6.4" AMOLED', hz: 120, touchHz: 240, tier: 'high', baseDpi: 550 },
-            { id: 'ss-a55', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy A55 / A54 5G', screen: '6.6" Super AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 540 },
-            { id: 'ss-a35', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy A35 / A34', screen: '6.6" Super AMOLED', hz: 120, touchHz: 180, tier: 'mid', baseDpi: 530 },
-            { id: 'ss-a25', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy A25 / A24', screen: '6.5" AMOLED', hz: 90, touchHz: 180, tier: 'mid', baseDpi: 510 },
-            { id: 'ss-a15', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy A15 / A14 / A12', screen: '6.5" FHD+', hz: 90, touchHz: 120, tier: 'low', baseDpi: 480 },
-            { id: 'ss-m54', os: 'android', brand: 'Samsung', name: 'Samsung Galaxy M54 / M34', screen: '6.7" AMOLED', hz: 120, touchHz: 180, tier: 'mid', baseDpi: 530 },
+  <script>
+    // =========================================================================
+    // 1. DEVICE DATABASE (iOS & ANDROID)
+    // =========================================================================
+    const PRESET_DEVICES = [
+      // iOS / iPadOS
+      { id: 'ip-16pm', name: 'iPhone 16 Pro Max', os: 'ios', hz: 120, tier: 'flagship', spec: 'Apple A18 Pro • 6.9" OLED 120Hz', base: [194, 188, 181, 174, 118, 168], fire: 44 },
+      { id: 'ip-15pm', name: 'iPhone 15 Pro Max', os: 'ios', hz: 120, tier: 'flagship', spec: 'Apple A17 Pro • 6.7" Super Retina XDR 120Hz', base: [195, 189, 182, 175, 116, 170], fire: 44 },
+      { id: 'ip-14pm', name: 'iPhone 14 Pro Max', os: 'ios', hz: 120, tier: 'flagship', spec: 'Apple A16 Bionic • 6.7" OLED 120Hz', base: [196, 190, 183, 176, 115, 170], fire: 45 },
+      { id: 'ip-13pm', name: 'iPhone 13 Pro Max', os: 'ios', hz: 120, tier: 'flagship', spec: 'Apple A15 Bionic • 6.7" OLED 120Hz', base: [196, 190, 184, 177, 115, 170], fire: 45 },
+      { id: 'ip-13', name: 'iPhone 13', os: 'ios', hz: 60, tier: 'high', spec: 'Apple A15 Bionic • 6.1" OLED 60Hz', base: [198, 192, 186, 179, 120, 172], fire: 46 },
+      { id: 'ip-12', name: 'iPhone 12', os: 'ios', hz: 60, tier: 'high', spec: 'Apple A14 Bionic • 6.1" OLED 60Hz', base: [198, 193, 187, 180, 122, 173], fire: 46 },
+      { id: 'ip-11', name: 'iPhone 11', os: 'ios', hz: 60, tier: 'mid', spec: 'Apple A13 Bionic • 6.1" Liquid Retina 60Hz', base: [199, 194, 188, 182, 124, 175], fire: 47 },
+      { id: 'ip-8p', name: 'iPhone 8 Plus', os: 'ios', hz: 60, tier: 'budget', spec: 'Apple A11 Bionic • 5.5" Retina HD 60Hz', base: [200, 195, 190, 184, 126, 176], fire: 48 },
+      { id: 'ipad-pro', name: 'iPad Pro M2 / M4', os: 'ios', hz: 120, tier: 'tablet', spec: 'Apple M-Series • 11"–13" ProMotion 120Hz', base: [186, 180, 174, 168, 112, 160], fire: 52 },
 
-            // --- ANDROID: XIAOMI / REDMI / POCO ---
-            { id: 'xm-14u', os: 'android', brand: 'Xiaomi / Redmi', name: 'Xiaomi 14 / 14 Ultra / 15', screen: '6.73" LTPO AMOLED', hz: 120, touchHz: 480, tier: 'flagship', baseDpi: 600 },
-            { id: 'xm-13t', os: 'android', brand: 'Xiaomi / Redmi', name: 'Xiaomi 13T / 13T Pro / 14T', screen: '6.67" AMOLED', hz: 144, touchHz: 480, tier: 'flagship', baseDpi: 610 },
-            { id: 'xm-rn14p', os: 'android', brand: 'Xiaomi / Redmi', name: 'Redmi Note 14 / 14 Pro+', screen: '6.67" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 560 },
-            { id: 'xm-rn13p', os: 'android', brand: 'Xiaomi / Redmi', name: 'Redmi Note 13 / 13 Pro 5G', screen: '6.67" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 560 },
-            { id: 'xm-rn12', os: 'android', brand: 'Xiaomi / Redmi', name: 'Redmi Note 12 / 12S / 11', screen: '6.67" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 540 },
-            { id: 'xm-rn10', os: 'android', brand: 'Xiaomi / Redmi', name: 'Redmi Note 10 Pro / Note 9 / Note 8', screen: '6.67" FHD+', hz: 120, touchHz: 180, tier: 'low', baseDpi: 500 },
-            { id: 'xm-13c', os: 'android', brand: 'Xiaomi / Redmi', name: 'Redmi 13C / 12 / 10C / 9A', screen: '6.74" IPS', hz: 90, touchHz: 120, tier: 'low', baseDpi: 470 },
-            { id: 'poco-x6p', os: 'android', brand: 'POCO', name: 'POCO X6 Pro / X7 Pro', screen: '6.67" Flow AMOLED', hz: 120, touchHz: 480, tier: 'flagship', baseDpi: 600 },
-            { id: 'poco-f6', os: 'android', brand: 'POCO', name: 'POCO F6 / F6 Pro / F5', screen: '6.67" AMOLED', hz: 120, touchHz: 480, tier: 'flagship', baseDpi: 600 },
-            { id: 'poco-x3p', os: 'android', brand: 'POCO', name: 'POCO X3 Pro / X4 Pro / X5', screen: '6.67" IPS/AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 550 },
-            { id: 'poco-m6', os: 'android', brand: 'POCO', name: 'POCO M6 Pro / M5 / C65', screen: '6.67" FHD+', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 520 },
+      // Android
+      { id: 'ss-s24u', name: 'Samsung S24 Ultra', os: 'android', hz: 120, tier: 'flagship', spec: 'Snapdragon 8 Gen 3 • 6.8" Dynamic AMOLED 120Hz', base: [192, 186, 179, 172, 116, 166], fire: 44, dpiStd: 560, dpiSafe: 520, pointerSpeed: 6 },
+      { id: 'ss-a55', name: 'Galaxy A55 5G', os: 'android', hz: 120, tier: 'mid', spec: 'Exynos 1480 • 6.6" Super AMOLED 120Hz', base: [196, 190, 184, 177, 120, 170], fire: 46, dpiStd: 540, dpiSafe: 500, pointerSpeed: 6 },
+      { id: 'ss-a15', name: 'Galaxy A15', os: 'android', hz: 90, tier: 'budget', spec: 'Helio G99 • 6.5" Super AMOLED 90Hz', base: [199, 194, 188, 182, 125, 175], fire: 48, dpiStd: 490, dpiSafe: 460, pointerSpeed: 7 },
+      { id: 'rn-13', name: 'Redmi Note 13', os: 'android', hz: 120, tier: 'mid', spec: 'Snapdragon 685 • 6.67" AMOLED 120Hz', base: [197, 191, 185, 178, 121, 172], fire: 46, dpiStd: 550, dpiSafe: 510, pointerSpeed: 6 },
+      { id: 'rn-13p', name: 'Redmi Note 13 Pro', os: 'android', hz: 120, tier: 'mid', spec: 'Snapdragon 7s Gen 2 • 6.67" AMOLED 120Hz', base: [195, 189, 183, 176, 119, 170], fire: 45, dpiStd: 560, dpiSafe: 520, pointerSpeed: 6 },
+      { id: 'poco-x6p', name: 'POCO X6 Pro', os: 'android', hz: 120, tier: 'gaming', spec: 'Dimensity 8300-Ultra • 6.67" Flow AMOLED 120Hz', base: [193, 187, 180, 173, 116, 168], fire: 44, dpiStd: 580, dpiSafe: 540, pointerSpeed: 5 },
+      { id: 'oppo-reno11', name: 'Oppo Reno11', os: 'android', hz: 120, tier: 'mid', spec: 'Dimensity 7050 • 6.7" 3D Curved AMOLED 120Hz', base: [195, 189, 183, 176, 118, 169], fire: 45, dpiStd: 550, dpiSafe: 510, pointerSpeed: 6 },
+      { id: 'vivo-v30', name: 'Vivo V30 5G', os: 'android', hz: 120, tier: 'mid', spec: 'Snapdragon 7 Gen 3 • 6.78" AMOLED 120Hz', base: [195, 189, 182, 175, 118, 169], fire: 45, dpiStd: 550, dpiSafe: 510, pointerSpeed: 6 },
+      { id: 'rog-8', name: 'ROG Phone 8', os: 'android', hz: 165, tier: 'gaming', spec: 'Snapdragon 8 Gen 3 • 6.78" LTPO AMOLED 165Hz', base: [190, 184, 177, 170, 114, 165], fire: 43, dpiStd: 600, dpiSafe: 550, pointerSpeed: 5 },
+    ];
 
-            // --- ANDROID: OPPO ---
-            { id: 'op-fx7', os: 'android', brand: 'Oppo', name: 'Oppo Find X7 Ultra / Find X8', screen: '6.82" LTPO AMOLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 580 },
-            { id: 'op-rn12', os: 'android', brand: 'Oppo', name: 'Oppo Reno12 / Reno12 Pro 5G', screen: '6.7" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 550 },
-            { id: 'op-rn11', os: 'android', brand: 'Oppo', name: 'Oppo Reno11 / Reno10 / Reno8', screen: '6.7" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 540 },
-            { id: 'op-a79', os: 'android', brand: 'Oppo', name: 'Oppo A79 / A78 / A60', screen: '6.72" FHD+', hz: 90, touchHz: 180, tier: 'mid', baseDpi: 510 },
-            { id: 'op-a58', os: 'android', brand: 'Oppo', name: 'Oppo A58 / A38 / A18 / A17', screen: '6.56" HD+', hz: 90, touchHz: 120, tier: 'low', baseDpi: 475 },
+    const QUICK_CHIP_NAMES = [
+      'iPhone 15 Pro Max',
+      'iPhone 13',
+      'iPhone 11',
+      'Redmi Note 13',
+      'POCO X6 Pro',
+      'Samsung S24 Ultra',
+      'ROG Phone 8',
+      'Oppo Reno11',
+    ];
 
-            // --- ANDROID: VIVO & IQOO ---
-            { id: 'vv-x100', os: 'android', brand: 'Vivo / iQOO', name: 'Vivo X100 Pro / X200 Pro', screen: '6.78" LTPO AMOLED', hz: 120, touchHz: 300, tier: 'flagship', baseDpi: 585 },
-            { id: 'vv-v40', os: 'android', brand: 'Vivo / iQOO', name: 'Vivo V40 / V30 / V29 5G', screen: '6.78" AMOLED', hz: 120, touchHz: 300, tier: 'mid', baseDpi: 555 },
-            { id: 'vv-y36', os: 'android', brand: 'Vivo / iQOO', name: 'Vivo Y36 / Y28 / Y17s / Y16', screen: '6.64" IPS', hz: 90, touchHz: 120, tier: 'low', baseDpi: 480 },
-            { id: 'iq-12', os: 'android', brand: 'Vivo / iQOO', name: 'iQOO 12 / iQOO 13 / Neo9 Pro', screen: '6.78" LTPO AMOLED', hz: 144, touchHz: 480, tier: 'flagship', baseDpi: 620 },
-            { id: 'iq-z9', os: 'android', brand: 'Vivo / iQOO', name: 'iQOO Z9 / Z9 Turbo / Z8', screen: '6.78" AMOLED', hz: 144, touchHz: 360, tier: 'high', baseDpi: 590 },
+    const SENS_LABELS = [
+      { key: 'general', name: 'Nhìn xung quanh', hint: 'Kéo tâm tầm gần & xoay góc nhìn' },
+      { key: 'redDot', name: 'Red Dot', hint: 'Bám đầu khi không mở ống ngắm xa' },
+      { key: 'scope2x', name: 'Ống ngắm 2x', hint: 'Kiểm soát giật & kéo tâm tầm trung' },
+      { key: 'scope4x', name: 'Ống ngắm 4x', hint: 'Giữ tâm ổn định khi rỉa tầm xa' },
+      { key: 'awm', name: 'Ống ngắm AWM', hint: 'Flick & căn ngắm súng bắn tỉa' },
+      { key: 'lookAround', name: 'Nhìn tự do', hint: 'Quan sát 360° không đổi hướng chạy' },
+    ];
 
-            // --- ANDROID: REALME ---
-            { id: 'rm-gt6', os: 'android', brand: 'Realme', name: 'Realme GT 6 / GT Neo6 SE', screen: '6.78" LTPO AMOLED', hz: 120, touchHz: 360, tier: 'flagship', baseDpi: 600 },
-            { id: 'rm-12p', os: 'android', brand: 'Realme', name: 'Realme 12 Pro+ / 13 Pro+', screen: '6.7" AMOLED', hz: 120, touchHz: 240, tier: 'mid', baseDpi: 550 },
-            { id: 'rm-c67', os: 'android', brand: 'Realme', name: 'Realme C67 / C55 / C53 / C35', screen: '6.72" IPS', hz: 90, touchHz: 180, tier: 'low', baseDpi: 485 },
+    const AIM_STYLE_META = {
+      balanced: { label: 'Cân bằng', sensDelta: [0, 0, 0, 0, 0, 0], fireDelta: 0 },
+      onetap: { label: 'One-Tap', sensDelta: [4, 5, 3, 2, 4, 2], fireDelta: -2 },
+      spray: { label: 'Vũ khí sấy', sensDelta: [-4, -5, -6, -7, -3, -2], fireDelta: 2 },
+    };
 
-            // --- ANDROID: GAMING PHONES (ASUS ROG / REDMAGIC / SONY / PIXEL) ---
-            { id: 'rog-8', os: 'android', brand: 'Gaming / Khác', name: 'Asus ROG Phone 8 Pro / ROG 7', screen: '6.78" AMOLED', hz: 165, touchHz: 720, tier: 'flagship', baseDpi: 640 },
-            { id: 'rmagic-9', os: 'android', brand: 'Gaming / Khác', name: 'Nubia RedMagic 9 Pro / 10 Pro', screen: '6.8" AMOLED', hz: 120, touchHz: 960, tier: 'flagship', baseDpi: 640 },
-            { id: 'pixel-9p', os: 'android', brand: 'Gaming / Khác', name: 'Google Pixel 8 Pro / 9 Pro XL', screen: '6.8" LTPO OLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 560 },
-            { id: 'sony-1v', os: 'android', brand: 'Gaming / Khác', name: 'Sony Xperia 1 V / 1 VI / 5 IV', screen: '6.5" OLED', hz: 120, touchHz: 240, tier: 'flagship', baseDpi: 560 },
-            { id: 'hw-p60', os: 'android', brand: 'Gaming / Khác', name: 'Huawei Pura 70 / P60 Pro / Mate 60', screen: '6.8" LTPO OLED', hz: 120, touchHz: 300, tier: 'flagship', baseDpi: 570 },
-            { id: 'tecno-pova', os: 'android', brand: 'Gaming / Khác', name: 'Tecno Pova 6 Pro / Infinix GT 20 Pro', screen: '6.78" AMOLED', hz: 144, touchHz: 360, tier: 'mid', baseDpi: 565 },
-            { id: 'vsmart-aris', os: 'android', brand: 'Gaming / Khác', name: 'Vsmart Aris Pro / Joy 4 / Live 4', screen: '6.5" FHD+', hz: 60, touchHz: 120, tier: 'low', baseDpi: 470 }
-        ];
+    // =========================================================================
+    // 2. INTELLIGENT CUSTOM DEVICE ANALYZER
+    // =========================================================================
+    const clamp = (n, min, max) => Math.max(min, Math.min(max, Math.round(n)));
 
-        // =========================================================================
-        // 2. STATE MANAGEMENT
-        // =========================================================================
-        let state = {
-            os: 'ios',
-            brand: 'Tất cả',
-            selectedDevice: DEVICE_DATABASE.find(d => d.id === 'ip-13pm'),
-            weapon: 'all',
-            swipe: 'medium',
-            currentResult: null,
-            savedProfiles: []
+    function hashString(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return Math.abs(h);
+    }
+
+    function analyzeCustomDevice(rawInput, forcedOs) {
+      const text = rawInput.trim();
+      const lower = text.toLowerCase();
+      const seed = hashString(lower);
+      const jitter = (seed % 5) - 2; // -2..+2
+
+      const looksLikeIos =
+        /\b(iphone|ipad|ipod|ios|macbook)\b/.test(lower) ||
+        (/\b(pro max|air|mini)\b/.test(lower) && /\b(11|12|13|14|15|16|17|x|xr|xs|se)\b/.test(lower));
+
+      const os = forcedOs === 'auto' ? (looksLikeIos ? 'ios' : 'android') : forcedOs;
+      const isTablet = /\b(ipad|tab|pad)\b/.test(lower);
+
+      const isGaming = /\b(rog|redmagic|black shark|poco|gt|iqoo|gaming|nitro|predator|legion)\b/.test(lower);
+      const isFlagship =
+        /\b(pro max|ultra|find x|x100|x200|s23|s24|s25|15 pro|16 pro|17 pro|pixel \d+ pro|mate \d+|pura \d+|oneplus 1[123])\b/.test(lower) ||
+        isGaming;
+      const isBudget =
+        /\b(a0\d|a1\d|a2\d|c\d\d|y0\d|y1\d|y2\d|y3\d|note 8|note 9|note 10|redmi 9|redmi 10|redmi 12|redmi 13c|lite|go|se|7 plus|8 plus)\b/.test(lower);
+
+      let tier = 'mid';
+      if (isTablet) tier = 'tablet';
+      else if (isFlagship) tier = 'flagship';
+      else if (isBudget) tier = 'budget';
+
+      // Detect refresh rate from text or infer by tier
+      let hz = 120;
+      const explicitHz = lower.match(/\b(60|90|120|144|165)\s*hz\b/);
+      if (explicitHz) {
+        hz = parseInt(explicitHz[1], 10);
+      } else if (os === 'ios') {
+        if (isTablet) hz = 120;
+        else if (/\b(13 pro|14 pro|15 pro|16 pro|17 pro)\b/.test(lower)) hz = 120;
+        else hz = 60;
+      } else {
+        if (isGaming) hz = 144;
+        else if (tier === 'flagship') hz = 120;
+        else if (tier === 'budget') hz = 90;
+        else hz = 120;
+      }
+
+      let base;
+      let fire;
+      let specDesc;
+
+      if (os === 'ios') {
+        if (tier === 'tablet') {
+          base = [186, 180, 174, 168, 113, 161];
+          fire = 52;
+          specDesc = `iPadOS • Màn hình lớn ${hz}Hz • Tối ưu góc vuốt rộng`;
+        } else if (hz >= 120) {
+          base = [195, 189, 182, 175, 117, 169];
+          fire = 44;
+          specDesc = `iOS ProMotion ${hz}Hz • Cảm ứng siêu nhạy, giữ tâm đầm`;
+        } else {
+          base = [198, 193, 187, 181, 122, 174];
+          fire = 47;
+          specDesc = `iOS ${hz}Hz • Bù tốc độ vuốt để kéo tâm thoát đầu`;
+        }
+      } else {
+        if (tier === 'flagship') {
+          base = [192, 186, 179, 172, 116, 166];
+          fire = 44;
+          specDesc = `Android Flagship (${hz}Hz) • Tần số lấy mẫu cảm ứng cao`;
+        } else if (tier === 'budget') {
+          base = [200, 195, 189, 183, 126, 176];
+          fire = 48;
+          specDesc = `Android Phổ thông (${hz}Hz) • Tăng độ nhạy hỗ trợ kéo nhẹ`;
+        } else {
+          base = [196, 190, 184, 177, 120, 170];
+          fire = 46;
+          specDesc = `Android Tầm trung (${hz}Hz) • Cân bằng độ bám & ổn định`;
+        }
+      }
+
+      const dpiOffset = (seed % 21) - 10;
+      let dpiStd = 545 + dpiOffset;
+      if (tier === 'flagship') dpiStd = 575 + dpiOffset;
+      if (tier === 'budget') dpiStd = 490 + dpiOffset;
+      dpiStd = clamp(dpiStd, 450, 620);
+      const dpiSafe = clamp(dpiStd - 40, 420, 580);
+      const pointerSpeed = tier === 'flagship' ? 5 : tier === 'budget' ? 7 : 6;
+      const cursorSpeed = hz >= 120 ? clamp(114 + (seed % 5), 112, 118) : clamp(117 + (seed % 4), 115, 120);
+
+      return {
+        name: text || (os === 'ios' ? 'iPhone Custom' : 'Android Custom'),
+        os,
+        hz,
+        tier,
+        isCustom: true,
+        spec: specDesc,
+        rawBase: base.map((v) => v + jitter),
+        rawFire: clamp(fire + ((seed % 3) - 1), 40, 56),
+        dpiStd,
+        dpiSafe,
+        pointerSpeed,
+        cursorSpeed,
+      };
+    }
+
+    function buildResultFromPreset(preset, forcedOs) {
+      const os = forcedOs === 'auto' ? preset.os : forcedOs;
+      const osChanged = os !== preset.os;
+      const delta = osChanged ? (os === 'ios' ? 2 : -1) : 0;
+
+      const dpiStd = preset.dpiStd || (preset.tier === 'flagship' ? 570 : preset.tier === 'budget' ? 490 : 545);
+      const dpiSafe = preset.dpiSafe || clamp(dpiStd - 40, 420, 580);
+      const pointerSpeed = preset.pointerSpeed || (preset.tier === 'flagship' ? 5 : 6);
+      const cursorSpeed = preset.hz >= 120 ? 115 : 118;
+
+      return {
+        name: preset.name,
+        os,
+        hz: preset.hz,
+        tier: preset.tier,
+        isCustom: false,
+        spec: osChanged ? `${preset.spec} • Hiệu chỉnh theo ${os.toUpperCase()}` : preset.spec,
+        rawBase: preset.base.map((v) => v + delta),
+        rawFire: preset.fire,
+        dpiStd,
+        dpiSafe,
+        pointerSpeed,
+        cursorSpeed,
+      };
+    }
+
+    function resolveDevice(rawInput, forcedOs, aimStyle) {
+      const cleaned = rawInput.trim();
+      let baseProfile;
+
+      if (!cleaned) {
+        baseProfile = buildResultFromPreset(PRESET_DEVICES[1], forcedOs); // iPhone 15 Pro Max
+      } else {
+        const lower = cleaned.toLowerCase();
+        const exactMatch = PRESET_DEVICES.find((d) => d.name.toLowerCase() === lower);
+        if (exactMatch) {
+          baseProfile = buildResultFromPreset(exactMatch, forcedOs);
+        } else {
+          const partialMatch = PRESET_DEVICES.find(
+            (d) => d.name.toLowerCase().includes(lower) || lower.includes(d.name.toLowerCase())
+          );
+          if (partialMatch && forcedOs === 'auto') {
+            baseProfile = buildResultFromPreset(partialMatch, forcedOs);
+          } else {
+            baseProfile = analyzeCustomDevice(cleaned, forcedOs);
+          }
+        }
+      }
+
+      const styleCfg = AIM_STYLE_META[aimStyle] || AIM_STYLE_META.balanced;
+      const keys = ['general', 'redDot', 'scope2x', 'scope4x', 'awm', 'lookAround'];
+      const mins = [165, 160, 150, 145, 85, 130];
+      const maxs = [200, 200, 200, 200, 175, 195];
+
+      const values = {};
+      keys.forEach((k, idx) => {
+        values[k] = clamp(baseProfile.rawBase[idx] + styleCfg.sensDelta[idx], mins[idx], maxs[idx]);
+      });
+
+      return {
+        ...baseProfile,
+        aimStyle,
+        aimStyleLabel: styleCfg.label,
+        values,
+        fireButton: clamp(baseProfile.rawFire + styleCfg.fireDelta, 38, 58),
+      };
+    }
+
+    // =========================================================================
+    // 3. STATE, ANIMATIONS & DOM REFERENCES
+    // =========================================================================
+    const state = {
+      query: 'iPhone 15 Pro Max',
+      forcedOs: 'auto',
+      aimStyle: 'balanced',
+      currentProfile: null,
+      fireOffset: 0,
+      prevValues: {
+        general: 195,
+        redDot: 189,
+        scope2x: 182,
+        scope4x: 175,
+        awm: 116,
+        lookAround: 170,
+      },
+    };
+
+    const els = {
+      deviceInput: document.getElementById('deviceInput'),
+      shortcutBadge: document.getElementById('shortcutBadge'),
+      clearBtn: document.getElementById('clearBtn'),
+      suggestionsBox: document.getElementById('suggestionsBox'),
+      quickChips: document.getElementById('quickChips'),
+      osBtns: document.querySelectorAll('.os-btn'),
+      styleBtns: document.querySelectorAll('.style-btn'),
+      activeDeviceName: document.getElementById('activeDeviceName'),
+      activePlatformBadge: document.getElementById('activePlatformBadge'),
+      activeMatchBadge: document.getElementById('activeMatchBadge'),
+      activeDeviceNote: document.getElementById('activeDeviceNote'),
+      sensList: document.getElementById('sensList'),
+      tuneEyebrow: document.getElementById('tuneEyebrow'),
+      tuneContent: document.getElementById('tuneContent'),
+      fireButtonVal: document.getElementById('fireButtonVal'),
+      fireDeltaBadge: document.getElementById('fireDeltaBadge'),
+      fireRadarRing: document.getElementById('fireRadarRing'),
+      fireButtonCircle: document.getElementById('fireButtonCircle'),
+      fireButtonTag: document.getElementById('fireButtonTag'),
+      fireButtonTip: document.getElementById('fireButtonTip'),
+      fireSlider: document.getElementById('fireSlider'),
+      fireMinLabel: document.getElementById('fireMinLabel'),
+      fireMaxLabel: document.getElementById('fireMaxLabel'),
+      resetFireBtn: document.getElementById('resetFireBtn'),
+      graphicsAdvice: document.getElementById('graphicsAdvice'),
+      copyAllBtn: document.getElementById('copyAllBtn'),
+      copyAllLabel: document.getElementById('copyAllLabel'),
+      copyTuneBtn: document.getElementById('copyTuneBtn'),
+      copyFireBtn: document.getElementById('copyFireBtn'),
+      toast: document.getElementById('toast'),
+      toastText: document.getElementById('toastText'),
+    };
+
+    let toastTimer = null;
+    function showToast(message) {
+      els.toastText.textContent = message;
+      els.toast.classList.remove('opacity-0', 'translate-y-2');
+      els.toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        els.toast.classList.remove('opacity-100', 'translate-y-0');
+        els.toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch {
+        showToast('Không thể sao chép trên trình duyệt này');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function animateCounter(el, startVal, endVal, duration = 360, suffix = '') {
+      if (!el) return;
+      if (startVal === endVal) {
+        el.textContent = `${endVal}${suffix}`;
+        return;
+      }
+      const startTime = performance.now();
+      function step(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(startVal + (endVal - startVal) * eased);
+        el.textContent = `${current}${suffix}`;
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        }
+      }
+      requestAnimationFrame(step);
+    }
+
+    function initSpotlights() {
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      });
+    }
+
+    // =========================================================================
+    // 4. RENDERING FUNCTIONS
+    // =========================================================================
+    function renderQuickChips() {
+      els.quickChips.innerHTML = QUICK_CHIP_NAMES.map((name) => {
+        const isSelected = state.query.trim().toLowerCase() === name.toLowerCase();
+        return `
+          <button
+            type="button"
+            data-chip="${name}"
+            class="quick-chip px-2.5 py-1 rounded-lg text-xs font-medium border transition cursor-pointer ${
+              isSelected
+                ? 'chip-active'
+                : 'bg-obsidian-950/90 border-white/[0.08] text-zinc-300 hover:border-white/25 hover:text-white'
+            }"
+          >
+            ${name}
+          </button>
+        `;
+      }).join('');
+
+      els.quickChips.querySelectorAll('.quick-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-chip');
+          state.query = val;
+          state.fireOffset = 0;
+          els.fireSlider.value = '0';
+          els.deviceInput.value = val;
+          syncInputControls();
+          els.suggestionsBox.classList.add('hidden');
+          updateProfile();
+        });
+      });
+    }
+
+    function renderSuggestions(filterText) {
+      const q = filterText.trim().toLowerCase();
+      const matches = PRESET_DEVICES.filter((d) => {
+        if (state.forcedOs !== 'auto' && d.os !== state.forcedOs) return false;
+        if (!q) return true;
+        return d.name.toLowerCase().includes(q) || d.spec.toLowerCase().includes(q) || d.os.toLowerCase().includes(q);
+      });
+
+      if (matches.length === 0) {
+        els.suggestionsBox.classList.add('hidden');
+        return;
+      }
+
+      els.suggestionsBox.innerHTML = matches
+        .slice(0, 9)
+        .map(
+          (item) => `
+          <button
+            type="button"
+            data-name="${item.name}"
+            class="suggestion-item w-full px-4 py-2.5 text-left hover:bg-white/[0.06] flex items-center justify-between gap-3 transition cursor-pointer"
+          >
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-semibold text-white truncate">${item.name}</div>
+              <div class="text-[11px] text-zinc-500 truncate">${item.spec}</div>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[10px] font-mono uppercase shrink-0 border ${
+              item.os === 'ios'
+                ? 'text-crimson-400 border-crimson-500/30'
+                : 'text-cyber-400 border-cyber-400/30'
+            }">
+              ${item.os === 'ios' ? 'iOS' : 'Android'} • ${item.hz}Hz
+            </span>
+          </button>
+        `
+        )
+        .join('');
+
+      els.suggestionsBox.querySelectorAll('.suggestion-item').forEach((el) => {
+        el.addEventListener('click', () => {
+          const picked = el.getAttribute('data-name');
+          state.query = picked;
+          state.fireOffset = 0;
+          els.fireSlider.value = '0';
+          els.deviceInput.value = picked;
+          syncInputControls();
+          els.suggestionsBox.classList.add('hidden');
+          updateProfile();
+        });
+      });
+
+      els.suggestionsBox.classList.remove('hidden');
+    }
+
+    function getAdjustedFireButton(profile) {
+      return clamp(profile.fireButton + state.fireOffset, 35, 62);
+    }
+
+    function renderFireButtonSection(profile) {
+      const finalFire = getAdjustedFireButton(profile);
+      els.fireButtonVal.textContent = `${finalFire}%`;
+
+      els.fireMinLabel.textContent = `${clamp(profile.fireButton - 5, 35, 62)}%`;
+      els.fireMaxLabel.textContent = `${clamp(profile.fireButton + 5, 35, 62)}%`;
+
+      if (state.fireOffset !== 0) {
+        els.fireDeltaBadge.classList.remove('hidden');
+        els.fireDeltaBadge.textContent = state.fireOffset > 0 ? `+${state.fireOffset}%` : `${state.fireOffset}%`;
+      } else {
+        els.fireDeltaBadge.classList.add('hidden');
+      }
+
+      const circlePx = Math.round(32 + ((finalFire - 35) / 27) * 28);
+      els.fireButtonCircle.style.width = `${circlePx}px`;
+      els.fireButtonCircle.style.height = `${circlePx}px`;
+      els.fireRadarRing.style.width = `${circlePx}px`;
+      els.fireRadarRing.style.height = `${circlePx}px`;
+
+      if (profile.tier === 'tablet') {
+        els.fireButtonTag.textContent = 'Tối ưu màn hình lớn';
+        els.fireButtonTip.textContent = 'Đặt nút bắn vừa tầm ngón cái, vuốt dứt khoát theo đường thẳng ngắn.';
+      } else if (finalFire <= 44) {
+        els.fireButtonTag.textContent = 'Kéo nhanh & thoát đầu';
+        els.fireButtonTip.textContent = 'Nút bắn gọn giúp vuốt lướt nhẹ, hạn chế lố đầu ở cự ly gần.';
+      } else {
+        els.fireButtonTag.textContent = 'Đầm tâm & dễ kiểm soát';
+        els.fireButtonTip.textContent = 'Tăng diện tích chạm giúp giữ lực vuốt ổn định khi sấy tầm trung.';
+      }
+    }
+
+    function renderProfile(profile) {
+      state.currentProfile = profile;
+
+      // Active Device Summary Header
+      els.activeDeviceName.textContent = profile.name;
+      els.activePlatformBadge.textContent = `${profile.os === 'ios' ? 'iOS' : 'Android'} • ${profile.hz}Hz`;
+      els.activeMatchBadge.textContent = profile.isCustom ? 'Tự phân tích thông minh' : 'Hồ sơ chuẩn';
+      els.activeDeviceNote.textContent = `${profile.spec} • Kiểu kéo: ${profile.aimStyleLabel}`;
+
+      // Left Column: 6 Sensitivity Bars
+      els.sensList.innerHTML = SENS_LABELS.map((item) => {
+        const val = profile.values[item.key];
+        const prev = state.prevValues[item.key] ?? Math.max(0, val - 18);
+        const pct = Math.max(5, Math.min(100, (val / 200) * 100));
+        return `
+          <div
+            role="button"
+            tabindex="0"
+            data-copy-val="${val}"
+            data-copy-label="${item.name}"
+            title="Nhấn để copy ${item.name}: ${val}"
+            class="sens-row group p-3 rounded-xl bg-obsidian-950/85 border border-white/[0.06] hover:border-crimson-500/50 hover:bg-obsidian-900/95 transition cursor-pointer select-none"
+          >
+            <div class="flex items-center justify-between gap-3 mb-2">
+              <div class="min-w-0">
+                <div class="text-xs sm:text-sm font-semibold text-zinc-100 group-hover:text-white transition">${item.name}</div>
+                <div class="text-[11px] text-zinc-500 truncate">${item.hint}</div>
+              </div>
+              <span
+                data-sens-key="${item.key}"
+                class="px-2.5 py-0.5 rounded-lg bg-white/[0.04] group-hover:bg-crimson-500/20 border border-white/[0.08] group-hover:border-crimson-500/50 font-mono text-base sm:text-lg font-extrabold text-crimson-400 group-hover:text-white transition shrink-0"
+              >
+                ${prev}
+              </span>
+            </div>
+            <div class="sens-track">
+              <div class="sens-fill" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Animate numbers smoothly
+      SENS_LABELS.forEach((item) => {
+        const numEl = els.sensList.querySelector(`[data-sens-key="${item.key}"]`);
+        const targetVal = profile.values[item.key];
+        const startVal = state.prevValues[item.key] ?? Math.max(0, targetVal - 15);
+        animateCounter(numEl, startVal, targetVal, 380);
+        state.prevValues[item.key] = targetVal;
+      });
+
+      els.sensList.querySelectorAll('.sens-row').forEach((row) => {
+        const triggerCopy = () => {
+          const v = row.getAttribute('data-copy-val');
+          const lbl = row.getAttribute('data-copy-label');
+          copyText(v, `Đã copy ${lbl}: ${v}`);
         };
-
-        // Load saved profiles from localStorage safely
-        try {
-            const rawSaved = localStorage.getItem('ff_pro_sens_2026_saved');
-            if (rawSaved) {
-                state.savedProfiles = JSON.parse(rawSaved);
-            }
-        } catch (e) {
-            console.warn('LocalStorage unavailable:', e);
-        }
-
-        // =========================================================================
-        // 3. DOM ELEMENTS
-        // =========================================================================
-        const els = {
-            osIosBtn: document.getElementById('os-ios-btn'),
-            osAndroidBtn: document.getElementById('os-android-btn'),
-            brandPills: document.getElementById('brand-pills'),
-            searchInput: document.getElementById('device-search-input'),
-            clearSearchBtn: document.getElementById('clear-search-btn'),
-            deviceDropdown: document.getElementById('device-dropdown'),
-            selectedDeviceName: document.getElementById('selected-device-name'),
-            selectedDeviceQuickSpec: document.getElementById('selected-device-quick-spec'),
-            generateBtn: document.getElementById('generate-btn'),
-            loadingPanel: document.getElementById('loading-panel'),
-            loadingStatusText: document.getElementById('loading-status-text'),
-            loadingProgressBar: document.getElementById('loading-progress-bar'),
-            resultsSection: document.getElementById('results-section'),
-            // Result fields
-            resOsIcon: document.getElementById('res-os-icon'),
-            resDeviceTitle: document.getElementById('res-device-title'),
-            resPlaystyleSummary: document.getElementById('res-playstyle-summary'),
-            resScreenSpec: document.getElementById('res-screen-spec'),
-            resHzSpec: document.getElementById('res-hz-spec'),
-            resTouchSpec: document.getElementById('res-touch-spec'),
-            // Bars & Numbers
-            valGeneral: document.getElementById('val-general'),
-            barGeneral: document.getElementById('bar-general'),
-            valReddot: document.getElementById('val-reddot'),
-            barReddot: document.getElementById('bar-reddot'),
-            val2x: document.getElementById('val-2x'),
-            bar2x: document.getElementById('bar-2x'),
-            val4x: document.getElementById('val-4x'),
-            bar4x: document.getElementById('bar-4x'),
-            valSniper: document.getElementById('val-sniper'),
-            barSniper: document.getElementById('bar-sniper'),
-            valFreelook: document.getElementById('val-freelook'),
-            barFreelook: document.getElementById('bar-freelook'),
-            // Gold cards
-            resFireBtn: document.getElementById('res-fire-btn'),
-            fireBtnVisual: document.getElementById('fire-btn-visual'),
-            resFireTip: document.getElementById('res-fire-tip'),
-            resDpiBadge: document.getElementById('res-dpi-badge'),
-            resDpiTitle: document.getElementById('res-dpi-title'),
-            resDpiValue: document.getElementById('res-dpi-value'),
-            resDpiDetails: document.getElementById('res-dpi-details'),
-            resPointerSpeed: document.getElementById('res-pointer-speed'),
-            resFpsAdvice: document.getElementById('res-fps-advice'),
-            // Actions & Saved
-            copyAllBtn: document.getElementById('copy-all-btn'),
-            saveProfileBtn: document.getElementById('save-profile-btn'),
-            toggleSavedBtn: document.getElementById('toggle-saved-btn'),
-            closeSavedBtn: document.getElementById('close-saved-btn'),
-            savedProfilesPanel: document.getElementById('saved-profiles-panel'),
-            savedProfilesList: document.getElementById('saved-profiles-list'),
-            savedCount: document.getElementById('saved-count'),
-            toastContainer: document.getElementById('toast-container')
-        };
-
-        // =========================================================================
-        // 4. TOAST NOTIFICATION SYSTEM
-        // =========================================================================
-        function showToast(message, type = 'success') {
-            const toast = document.createElement('div');
-            const colors = {
-                success: 'border-neon-red bg-carbon-900/95 text-white shadow-[0_0_20px_rgba(255,30,66,0.4)]',
-                gold: 'border-neon-gold bg-carbon-900/95 text-neon-gold shadow-[0_0_20px_rgba(255,183,3,0.3)]',
-                info: 'border-neon-cyan bg-carbon-900/95 text-white'
-            };
-            const icons = {
-                success: 'fa-circle-check text-neon-red',
-                gold: 'fa-bookmark text-neon-gold',
-                info: 'fa-circle-info text-neon-cyan'
-            };
-
-            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl border ${colors[type] || colors.success} backdrop-blur-md text-xs sm:text-sm font-semibold transform transition-all duration-300 translate-x-10 opacity-0`;
-            toast.innerHTML = `
-                <i class="fa-solid ${icons[type] || icons.success} text-base shrink-0"></i>
-                <span>${message}</span>
-            `;
-
-            els.toastContainer.appendChild(toast);
-            requestAnimationFrame(() => {
-                toast.classList.remove('translate-x-10', 'opacity-0');
-            });
-
-            setTimeout(() => {
-                toast.classList.add('translate-x-10', 'opacity-0');
-                setTimeout(() => toast.remove(), 300);
-            }, 3000);
-        }
-
-        // =========================================================================
-        // 5. OS, BRAND & DEVICE SEARCH LOGIC
-        // =========================================================================
-        function selectOS(os) {
-            state.os = os;
-            state.brand = 'Tất cả';
-
-            // Update OS Tab styling
-            if (os === 'ios') {
-                els.osIosBtn.className = 'os-tab active flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-neon-red bg-neon-red/20 text-white font-bold transition-all cursor-pointer shadow-[0_0_20px_rgba(255,30,66,0.3)]';
-                els.osAndroidBtn.className = 'os-tab flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-white/10 bg-carbon-900/80 hover:border-white/30 text-gray-300 font-bold transition-all cursor-pointer';
-            } else {
-                els.osAndroidBtn.className = 'os-tab active flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-neon-red bg-neon-red/20 text-white font-bold transition-all cursor-pointer shadow-[0_0_20px_rgba(255,30,66,0.3)]';
-                els.osIosBtn.className = 'os-tab flex items-center justify-center gap-3 py-3.5 px-4 rounded-xl border-2 border-white/10 bg-carbon-900/80 hover:border-white/30 text-gray-300 font-bold transition-all cursor-pointer';
-            }
-
-            // Pick default device for that OS
-            const firstDevice = DEVICE_DATABASE.find(d => d.os === os);
-            if (firstDevice) {
-                setSelectedDevice(firstDevice);
-            }
-
-            els.searchInput.value = '';
-            els.clearSearchBtn.classList.add('hidden');
-            renderBrandPills();
-            renderDeviceDropdown();
-        }
-
-        function renderBrandPills() {
-            const brands = ['Tất cả', ...new Set(DEVICE_DATABASE.filter(d => d.os === state.os).map(d => d.brand))];
-            els.brandPills.innerHTML = brands.map(brand => {
-                const isActive = state.brand === brand;
-                return `
-                    <button type="button" onclick="selectBrand('${brand}')" class="px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
-                        isActive 
-                        ? 'bg-neon-red text-white border-neon-red shadow-[0_0_12px_rgba(255,30,66,0.45)]' 
-                        : 'bg-carbon-900/90 text-gray-300 border-white/10 hover:border-white/30'
-                    }">
-                        ${brand}
-                    </button>
-                `;
-            }).join('');
-        }
-
-        function selectBrand(brand) {
-            state.brand = brand;
-            renderBrandPills();
-            renderDeviceDropdown(true);
-        }
-
-        function setSelectedDevice(device) {
-            state.selectedDevice = device;
-            els.selectedDeviceName.textContent = device.name;
-            els.selectedDeviceQuickSpec.textContent = `${device.hz}Hz • ${device.touchHz}Hz Touch`;
-            els.deviceDropdown.classList.add('hidden');
-        }
-
-        function renderDeviceDropdown(forceOpen = false) {
-            const query = els.searchInput.value.trim().toLowerCase();
-            let filtered = DEVICE_DATABASE.filter(d => d.os === state.os);
-
-            if (state.brand !== 'Tất cả') {
-                filtered = filtered.filter(d => d.brand === state.brand);
-            }
-
-            if (query) {
-                filtered = filtered.filter(d => 
-                    d.name.toLowerCase().includes(query) || 
-                    d.brand.toLowerCase().includes(query)
-                );
-            }
-
-            if (filtered.length === 0) {
-                els.deviceDropdown.innerHTML = `
-                    <div class="p-4 text-center text-xs text-gray-400">
-                        Không tìm thấy dòng máy khớp từ khóa. Hệ thống sẽ dùng cấu hình chuẩn <strong class="text-white">${state.os.toUpperCase()} Pro</strong> nếu bạn nhập tên tùy chỉnh!
-                        <button type="button" onclick="useCustomDevice()" class="mt-2 block mx-auto px-3 py-1.5 rounded-lg bg-neon-red text-white font-bold">
-                            Dùng tên máy "${els.searchInput.value.trim()}"
-                        </button>
-                    </div>
-                `;
-            } else {
-                els.deviceDropdown.innerHTML = filtered.map(device => `
-                    <button type="button" onclick="pickDeviceById('${device.id}')" class="w-full px-4 py-3 text-left hover:bg-neon-red/15 flex items-center justify-between gap-2 transition cursor-pointer">
-                        <div>
-                            <div class="text-xs sm:text-sm font-bold text-white">${device.name}</div>
-                            <div class="text-[11px] text-gray-400">${device.brand} • ${device.screen}</div>
-                        </div>
-                        <span class="px-2 py-0.5 rounded bg-carbon-950 border border-white/10 font-rajdhani font-bold text-xs text-neon-glow shrink-0">
-                            ${device.hz}Hz
-                        </span>
-                    </button>
-                `).join('');
-            }
-
-            if (forceOpen) {
-                els.deviceDropdown.classList.remove('hidden');
-            }
-        }
-
-        function pickDeviceById(id) {
-            const found = DEVICE_DATABASE.find(d => d.id === id);
-            if (found) {
-                setSelectedDevice(found);
-                els.searchInput.value = found.name;
-                els.clearSearchBtn.classList.remove('hidden');
-            }
-        }
-
-        function useCustomDevice() {
-            const customName = els.searchInput.value.trim();
-            if (!customName) return;
-            const customObj = {
-                id: 'custom-' + Date.now(),
-                os: state.os,
-                brand: state.os === 'ios' ? 'Apple' : 'Android Custom',
-                name: customName,
-                screen: state.os === 'ios' ? '6.1"-6.7" Retina/OLED' : '6.67" FHD+ AMOLED',
-                hz: 120,
-                touchHz: 240,
-                tier: 'mid',
-                baseDpi: 550
-            };
-            setSelectedDevice(customObj);
-        }
-
-        // Search input listeners
-        els.searchInput.addEventListener('focus', () => renderDeviceDropdown(true));
-        els.searchInput.addEventListener('input', () => {
-            if (els.searchInput.value.trim().length > 0) {
-                els.clearSearchBtn.classList.remove('hidden');
-            } else {
-                els.clearSearchBtn.classList.add('hidden');
-            }
-            renderDeviceDropdown(true);
+        row.addEventListener('click', triggerCopy);
+        row.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerCopy();
+          }
         });
+      });
 
-        els.clearSearchBtn.addEventListener('click', () => {
-            els.searchInput.value = '';
-            els.clearSearchBtn.classList.add('hidden');
-            renderDeviceDropdown(true);
-            els.searchInput.focus();
+      // Right Top Card: Android DPI vs iOS Accessibility
+      if (profile.os === 'android') {
+        els.tuneEyebrow.textContent = 'ANDROID DPI & CON TRỎ';
+        els.copyTuneBtn.textContent = 'Copy DPI';
+        els.tuneContent.innerHTML = `
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-xl bg-obsidian-950/90 border border-crimson-500/35">
+              <div class="text-[11px] text-zinc-400">DPI khuyến nghị</div>
+              <div id="dpiStdCounter" class="font-mono text-2xl sm:text-3xl font-extrabold text-white mt-0.5">${profile.dpiStd}</div>
+              <div class="text-[10px] text-crimson-400 font-medium mt-0.5">Kéo nhẹ, bám đầu</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-950/90 border border-cyber-400/25">
+              <div class="text-[11px] text-zinc-400">DPI an toàn tối đa</div>
+              <div id="dpiSafeCounter" class="font-mono text-2xl sm:text-3xl font-extrabold text-cyber-400 mt-0.5">${profile.dpiSafe}</div>
+              <div class="text-[10px] text-zinc-400 mt-0.5">Không vỡ giao diện</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-xl bg-obsidian-950/80 border border-white/[0.07] flex items-center justify-between text-xs">
+            <span class="text-zinc-400">Tốc độ con trỏ hệ thống:</span>
+            <span class="font-mono font-bold text-white">Mức ${profile.pointerSpeed} / 7</span>
+          </div>
+          <p class="text-[11px] text-zinc-400 leading-relaxed">
+            Chỉnh tại <span class="text-zinc-200 font-medium">Tùy chọn nhà phát triển → Độ rộng tối thiểu</span>.
+          </p>
+        `;
+        animateCounter(document.getElementById('dpiStdCounter'), Math.max(360, profile.dpiStd - 35), profile.dpiStd, 380);
+        animateCounter(document.getElementById('dpiSafeCounter'), Math.max(360, profile.dpiSafe - 35), profile.dpiSafe, 380);
+      } else {
+        els.tuneEyebrow.textContent = 'iOS TRỢ NĂNG & CON TRỎ';
+        els.copyTuneBtn.textContent = 'Copy thông số';
+        els.tuneContent.innerHTML = `
+          <div class="p-3.5 rounded-xl bg-obsidian-950/90 border border-cyber-400/25 flex items-center justify-between">
+            <div>
+              <div class="text-[11px] text-zinc-400">Tốc độ con trỏ trượt</div>
+              <div class="text-[11px] text-zinc-500 mt-0.5">Trợ năng → Điều khiển công tắc</div>
+            </div>
+            <div id="iosCursorCounter" class="font-mono text-3xl font-extrabold text-cyber-400">${profile.cursorSpeed}</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-obsidian-950/90 border border-white/[0.08] space-y-2 text-xs text-zinc-300">
+            <div class="flex items-center justify-between">
+              <span class="text-zinc-400">Chế độ con trỏ trượt:</span>
+              <span class="font-semibold text-white">Chính xác (Precise)</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-zinc-400">Chạm thích nghi:</span>
+              <span class="font-mono font-semibold text-crimson-400">Bật • Giữ 0.10s</span>
+            </div>
+          </div>
+        `;
+        animateCounter(document.getElementById('iosCursorCounter'), Math.max(80, profile.cursorSpeed - 12), profile.cursorSpeed, 380);
+      }
+
+      // Right Bottom Card: Fire Button
+      renderFireButtonSection(profile);
+
+      els.graphicsAdvice.textContent =
+        profile.hz >= 120 ? 'FPS Cao • Siêu mượt' : profile.tier === 'budget' ? 'FPS Cao • Tiêu chuẩn' : 'FPS Cao • Mượt';
+    }
+
+    function syncInputControls() {
+      const hasVal = !!state.query.trim();
+      els.clearBtn.classList.toggle('hidden', !hasVal);
+      els.shortcutBadge.classList.toggle('sm:inline-flex', !hasVal);
+    }
+
+    function updateProfile() {
+      const profile = resolveDevice(state.query, state.forcedOs, state.aimStyle);
+      renderProfile(profile);
+      renderQuickChips();
+    }
+
+    // =========================================================================
+    // 5. EVENT LISTENERS & KEYBOARD SHORTCUT "/"
+    // =========================================================================
+    els.deviceInput.addEventListener('input', (e) => {
+      state.query = e.target.value;
+      state.fireOffset = 0;
+      els.fireSlider.value = '0';
+      syncInputControls();
+      renderSuggestions(state.query);
+      updateProfile();
+    });
+
+    els.deviceInput.addEventListener('focus', () => {
+      renderSuggestions(state.query);
+    });
+
+    els.clearBtn.addEventListener('click', () => {
+      state.query = '';
+      state.fireOffset = 0;
+      els.fireSlider.value = '0';
+      els.deviceInput.value = '';
+      syncInputControls();
+      els.deviceInput.focus();
+      renderSuggestions('');
+      updateProfile();
+    });
+
+    // Global "/" shortcut to focus search bar
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== els.deviceInput) {
+        e.preventDefault();
+        els.deviceInput.focus();
+        els.deviceInput.select();
+      } else if (e.key === 'Escape') {
+        els.suggestionsBox.classList.add('hidden');
+        els.deviceInput.blur();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!els.deviceInput.contains(e.target) && !els.suggestionsBox.contains(e.target)) {
+        els.suggestionsBox.classList.add('hidden');
+      }
+    });
+
+    els.osBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const os = btn.getAttribute('data-os');
+        state.forcedOs = os;
+        els.osBtns.forEach((b) => {
+          const active = b.getAttribute('data-os') === os;
+          b.classList.toggle('bg-white/10', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('text-zinc-400', !active);
         });
+        updateProfile();
+      });
+    });
 
-        // Close dropdown when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!els.searchInput.contains(e.target) && !els.deviceDropdown.contains(e.target)) {
-                els.deviceDropdown.classList.add('hidden');
-            }
+    els.styleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const style = btn.getAttribute('data-style');
+        state.aimStyle = style;
+        state.fireOffset = 0;
+        els.fireSlider.value = '0';
+        els.styleBtns.forEach((b) => {
+          const active = b.getAttribute('data-style') === style;
+          b.classList.toggle('bg-crimson-500', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('shadow-sm', active);
+          b.classList.toggle('shadow-crimson-500/30', active);
+          b.classList.toggle('text-zinc-400', !active);
         });
+        updateProfile();
+      });
+    });
 
-        // Weapon & Swipe Option Buttons
-        document.querySelectorAll('#weapon-options .option-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('#weapon-options .option-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                state.weapon = btn.dataset.weapon;
-            });
-        });
+    els.fireSlider.addEventListener('input', (e) => {
+      state.fireOffset = parseInt(e.target.value, 10) || 0;
+      if (state.currentProfile) {
+        renderFireButtonSection(state.currentProfile);
+      }
+    });
 
-        document.querySelectorAll('#swipe-options .option-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('#swipe-options .option-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                state.swipe = btn.dataset.swipe;
-            });
-        });
+    els.resetFireBtn.addEventListener('click', () => {
+      state.fireOffset = 0;
+      els.fireSlider.value = '0';
+      if (state.currentProfile) {
+        renderFireButtonSection(state.currentProfile);
+      }
+    });
 
-        // =========================================================================
-        // 6. SMART SENSITIVITY & DPI CALCULATION ENGINE (0 - 200 SCALE)
-        // =========================================================================
-        function clamp(val, min, max) {
-            return Math.max(min, Math.min(max, Math.round(val)));
-        }
+    els.copyTuneBtn.addEventListener('click', () => {
+      const p = state.currentProfile;
+      if (!p) return;
+      const text =
+        p.os === 'android'
+          ? `${p.dpiStd} DPI (An toàn: ${p.dpiSafe} DPI) • Tốc độ con trỏ: ${p.pointerSpeed}/7`
+          : `Con trỏ trượt: ${p.cursorSpeed} (Chính xác) | Chạm thích nghi: Bật (0.10s)`;
+      copyText(text, p.os === 'android' ? `Đã copy ${p.dpiStd} DPI` : 'Đã copy thông số Trợ năng iOS');
+    });
 
-        // Deterministic hash from device name so same device gives consistent pro baseline
-        function getDeviceSeed(str) {
-            let hash = 0;
-            for (let i = 0; i < str.length; i++) {
-                hash = ((hash << 5) - hash) + str.charCodeAt(i);
-                hash |= 0;
-            }
-            return Math.abs(hash % 7) - 3; // -3 to +3 micro-tuning
-        }
+    els.copyFireBtn.addEventListener('click', () => {
+      const p = state.currentProfile;
+      if (!p) return;
+      const finalFire = getAdjustedFireButton(p);
+      copyText(`${finalFire}%`, `Đã copy kích thước nút bắn: ${finalFire}%`);
+    });
 
-        function calculateSensitivityProfile() {
-            const dev = state.selectedDevice;
-            const seed = getDeviceSeed(dev.name);
+    let copyAllResetTimer = null;
+    els.copyAllBtn.addEventListener('click', () => {
+      const p = state.currentProfile;
+      if (!p) return;
+      const finalFire = getAdjustedFireButton(p);
+      const tuneLine =
+        p.os === 'android'
+          ? `DPI: ${p.dpiStd} (An toàn: ${p.dpiSafe}) • Con trỏ: ${p.pointerSpeed}/7`
+          : `Con trỏ trượt: ${p.cursorSpeed} (Chính xác) | Chạm thích nghi: 0.10s`;
 
-            // Base sensitivity calibrated for Free Fire's 0-200 scale
-            // Lower Hz / older touch controllers need slightly higher sensitivity to reach head effortlessly
-            let general = 192;
-            let redDot = 185;
-            let scope2x = 178;
-            let scope4x = 172;
-            let sniper = 112;
-            let freeLook = 165;
-            let fireButton = 46;
+      const summary = [
+        `[anhhaodev • PRO SENS ENGINE]`,
+        `Thiết bị: ${p.name} (${p.os === 'ios' ? 'iOS' : 'Android'} • ${p.hz}Hz)`,
+        `Kiểu kéo tâm: ${p.aimStyleLabel}`,
+        `Nhìn xung quanh: ${p.values.general}`,
+        `Red Dot: ${p.values.redDot}`,
+        `Ống ngắm 2x: ${p.values.scope2x}`,
+        `Ống ngắm 4x: ${p.values.scope4x}`,
+        `Ống ngắm AWM: ${p.values.awm}`,
+        `Nhìn tự do: ${p.values.lookAround}`,
+        `Nút bắn: ${finalFire}%`,
+        tuneLine,
+      ].join('\n');
 
-            // 1. Adjust by Hardware Tier & Refresh Rate
-            if (dev.os === 'ios') {
-                if (dev.hz >= 120) {
-                    general = 194;
-                    redDot = 187;
-                    scope2x = 180;
-                    scope4x = 174;
-                    fireButton = 44;
-                } else {
-                    general = 197;
-                    redDot = 190;
-                    scope2x = 184;
-                    scope4x = 178;
-                    fireButton = 47;
-                }
-                if (dev.tier === 'tablet') {
-                    general = 186;
-                    redDot = 179;
-                    fireButton = 52;
-                }
-            } else {
-                // Android calibration
-                if (dev.tier === 'low' || dev.hz <= 60) {
-                    general = 198;
-                    redDot = 193;
-                    scope2x = 188;
-                    scope4x = 182;
-                    fireButton = 49;
-                } else if (dev.tier === 'mid') {
-                    general = 195;
-                    redDot = 189;
-                    scope2x = 183;
-                    scope4x = 177;
-                    fireButton = 46;
-                } else {
-                    // High / Flagship Android
-                    general = 191;
-                    redDot = 184;
-                    scope2x = 178;
-                    scope4x = 172;
-                    fireButton = 44;
-                }
-            }
+      copyText(summary, 'Đã sao chép toàn bộ cấu hình');
 
-            // 2. Adjust by Weapon / Playstyle
-            const weaponLabels = {
-                all: 'Toàn Diện (All Guns)',
-                smg: 'Tiểu Liên (MP40 / UMP)',
-                ar: 'Súng Trường (AK / SCAR / Woodpecker)',
-                shotgun: 'Shotgun One-Shot (M1887 / M1014)',
-                sniper: 'Bắn Tỉa / Tầm Xa (AWM / SKS)'
-            };
+      els.copyAllLabel.textContent = 'Đã sao chép!';
+      clearTimeout(copyAllResetTimer);
+      copyAllResetTimer = setTimeout(() => {
+        els.copyAllLabel.textContent = 'Sao chép toàn bộ';
+      }, 1800);
+    });
 
-            let fireTip = 'Đặt nút bắn thấp ngang tầm ngón cái. Vuốt chữ J nhẹ ở tầm gần, kéo thẳng dứt khoát ở tầm trung.';
-
-            if (state.weapon === 'smg') {
-                general += 3;
-                redDot += 4;
-                fireButton -= 2;
-                fireTip = 'Nút bắn nhỏ gọn giúp tăng gia tốc vuốt MP40/UMP. Kéo thẳng nhanh 1 nhịp rồi thả nhẹ để đạn găm chùm vào đầu.';
-            } else if (state.weapon === 'ar') {
-                general -= 2;
-                redDot -= 2;
-                scope2x += 3;
-                scope4x += 4;
-                fireButton += 1;
-                fireTip = 'Giữ nút bắn ổn định, vuốt đều tay theo nhịp 3-4 viên để tránh tâm nở khi bắn AK, SCAR hoặc Woodpecker.';
-            } else if (state.weapon === 'shotgun') {
-                general += 5;
-                redDot += 5;
-                fireButton -= 3;
-                fireTip = 'Đặt tâm dưới chân địch (màu trắng), vuốt chữ J cực nhanh từ dưới lên trên để one-shot M1887/M1014.';
-            } else if (state.weapon === 'sniper') {
-                general -= 3;
-                sniper += 28;
-                scope4x += 5;
-                fireButton += 3;
-                fireTip = 'Ưu tiên độ đầm tâm khi flick AWM/M82B. Dùng nút bắn trái kết hợp đổi súng nhanh để tối ưu tốc độ.';
-            }
-
-            // 3. Adjust by Swipe Feel
-            const swipeLabels = {
-                light: 'Vuốt Nhẹ / Mượt',
-                medium: 'Vuốt Trung Bình',
-                heavy: 'Vuốt Mạnh / Nhanh'
-            };
-
-            if (state.swipe === 'light') {
-                general += 3;
-                redDot += 3;
-                scope2x += 2;
-                scope4x += 2;
-                fireButton -= 1;
-            } else if (state.swipe === 'heavy') {
-                general -= 5;
-                redDot -= 5;
-                scope2x -= 4;
-                scope4x -= 4;
-                fireButton += 2;
-            }
-
-            // Apply subtle device-specific signature
-            general = clamp(general + seed, 175, 200);
-            redDot = clamp(redDot + seed, 168, 200);
-            scope2x = clamp(scope2x + seed, 160, 198);
-            scope4x = clamp(scope4x + seed, 155, 195);
-            sniper = clamp(sniper + seed, 95, 165);
-            freeLook = clamp(freeLook + seed, 140, 190);
-            fireButton = clamp(fireButton, 40, 56);
-
-            // 4. Calculate DPI (Android) or Gliding Cursor (iOS)
-            let dpiInfo = {};
-            if (dev.os === 'ios') {
-                const cursorSpeed = dev.hz >= 120 ? 115 : 118;
-                dpiInfo = {
-                    isIOS: true,
-                    badge: 'IOS ACCESSIBILITY // THAY THẾ DPI',
-                    title: 'Con Trỏ Trượt (Gliding Cursor)',
-                    value: `${cursorSpeed} / 120`,
-                    copyText: `Con trỏ trượt iOS: Chính xác (Precise) - Tốc độ ${cursorSpeed} | Chạm thích nghi: 0.10s`,
-                    html: `
-                        <div class="flex justify-between"><span class="text-gray-400">Kiểu con trỏ trượt:</span> <strong class="text-white">Chính xác (Precise)</strong></div>
-                        <div class="flex justify-between"><span class="text-gray-400">Tốc độ con trỏ trượt:</span> <strong class="text-neon-gold">${cursorSpeed}</strong></div>
-                        <div class="flex justify-between"><span class="text-gray-400">Chạm thích nghi (Touch):</span> <strong class="text-neon-cyan">Bật (0.10 giây)</strong></div>
-                    `
-                };
-            } else {
-                let rawDpi = dev.baseDpi || 540;
-                if (state.swipe === 'light') rawDpi += 25;
-                if (state.swipe === 'heavy') rawDpi -= 20;
-                if (state.weapon === 'shotgun' || state.weapon === 'smg') rawDpi += 15;
-                // Keep DPI within safe boundaries (460 - 650)
-                const safeDpi = clamp(rawDpi, 460, 650);
-
-                dpiInfo = {
-                    isIOS: false,
-                    badge: 'ANDROID DEVELOPER // DPI CHUẨN',
-                    title: 'Độ Rộng Tối Thiểu (DPI)',
-                    value: `${safeDpi} DPI`,
-                    copyText: `DPI Android: ${safeDpi} (An toàn, không treo máy)`,
-                    html: `
-                        <div class="flex justify-between"><span class="text-gray-400">Mức DPI khuyến nghị:</span> <strong class="text-neon-gold">${safeDpi} dp</strong></div>
-                        <div class="flex justify-between"><span class="text-gray-400">Ngưỡng an toàn máy:</span> <strong class="text-emerald-400">An toàn 100% (&lt; 680)</strong></div>
-                        <div class="text-[11px] text-gray-400 pt-1 border-t border-white/10">
-                            <i class="fa-solid fa-shield-check text-emerald-400 mr-1"></i> Đã tối ưu chống vỡ chữ & chống treo hệ thống cho ${dev.brand}.
-                        </div>
-                    `
-                };
-            }
-
-            return {
-                device: dev,
-                weaponLabel: weaponLabels[state.weapon],
-                swipeLabel: swipeLabels[state.swipe],
-                general,
-                redDot,
-                scope2x,
-                scope4x,
-                sniper,
-                freeLook,
-                fireButton,
-                fireTip,
-                dpiInfo,
-                timestamp: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })
-            };
-        }
-
-        // =========================================================================
-        // 7. RENDER RESULTS & SIMULATED HARDWARE SCAN
-        // =========================================================================
-        function renderResultToUI(res) {
-            state.currentResult = res;
-
-            // Header Info
-            els.resOsIcon.className = res.device.os === 'ios' 
-                ? 'fa-brands fa-apple text-2xl text-white' 
-                : 'fa-brands fa-android text-2xl text-emerald-400';
-            els.resDeviceTitle.textContent = res.device.name;
-            els.resPlaystyleSummary.textContent = `Phong cách: ${res.weaponLabel} • Cảm giác vuốt: ${res.swipeLabel}`;
-
-            els.resScreenSpec.textContent = res.device.screen;
-            els.resHzSpec.textContent = `${res.device.hz}Hz`;
-            els.resTouchSpec.textContent = `${res.device.touchHz}Hz`;
-
-            // Animate 6 Sensitivity Bars (Scale 0 - 200 -> width = val / 2 %)
-            const updateBar = (valEl, barEl, score) => {
-                valEl.textContent = score;
-                barEl.style.width = `${(score / 200) * 100}%`;
-            };
-
-            updateBar(els.valGeneral, els.barGeneral, res.general);
-            updateBar(els.valReddot, els.barReddot, res.redDot);
-            updateBar(els.val2x, els.bar2x, res.scope2x);
-            updateBar(els.val4x, els.bar4x, res.scope4x);
-            updateBar(els.valSniper, els.barSniper, res.sniper);
-            updateBar(els.valFreelook, els.barFreelook, res.freeLook);
-
-            // Fire Button
-            els.resFireBtn.textContent = `${res.fireButton}%`;
-            els.resFireTip.textContent = res.fireTip;
-            // Scale visual circle between 22px and 40px
-            const visualPx = Math.round(18 + (res.fireButton - 40) * 1.1);
-            els.fireBtnVisual.style.width = `${visualPx}px`;
-            els.fireBtnVisual.style.height = `${visualPx}px`;
-
-            // DPI / iOS Cursor
-            els.resDpiBadge.textContent = res.dpiInfo.badge;
-            els.resDpiTitle.textContent = res.dpiInfo.title;
-            els.resDpiValue.textContent = res.dpiInfo.value;
-            els.resDpiDetails.innerHTML = res.dpiInfo.html;
-
-            // Pointer speed & FPS
-            els.resPointerSpeed.textContent = res.device.os === 'ios' ? 'NHANH (FAST)' : 'TỐI ĐA (100%)';
-            els.resFpsAdvice.innerHTML = res.device.hz >= 90
-                ? `Màn hình <strong class="text-white">${res.device.hz}Hz</strong> hỗ trợ kéo tâm siêu mượt. Hãy bật <strong class="text-neon-gold">FPS Cao</strong> trong Free Fire để đạt tốc độ phản hồi tối đa.`
-                : `Máy <strong class="text-white">60Hz</strong> nên chọn đồ họa <strong class="text-neon-gold">Thấp/Thường + FPS Cao</strong> để tránh tụt FPS khi giao tranh gần.`;
-        }
-
-        function triggerGenerateFlow() {
-            const dev = state.selectedDevice;
-            els.resultsSection.classList.add('opacity-40', 'pointer-events-none');
-            els.loadingPanel.classList.remove('hidden');
-            els.loadingProgressBar.style.width = '15%';
-            els.loadingStatusText.textContent = `Đang quét thông số màn hình ${dev.name} (${dev.hz}Hz)...`;
-
-            setTimeout(() => {
-                els.loadingProgressBar.style.width = '55%';
-                els.loadingStatusText.textContent = `Đang hiệu chỉnh Touch Sampling Rate (${dev.touchHz}Hz) & độ trễ vuốt...`;
-            }, 260);
-
-            setTimeout(() => {
-                els.loadingProgressBar.style.width = '92%';
-                els.loadingStatusText.textContent = `Đang tính toán độ nhạy Full Đỏ (0-200) & ${dev.os === 'ios' ? 'Con trỏ trượt iOS' : 'DPI chuẩn'}...`;
-            }, 540);
-
-            setTimeout(() => {
-                els.loadingProgressBar.style.width = '100%';
-                els.loadingPanel.classList.add('hidden');
-                els.resultsSection.classList.remove('opacity-40', 'pointer-events-none');
-
-                const result = calculateSensitivityProfile();
-                renderResultToUI(result);
-
-                // Smooth scroll to results on mobile
-                if (window.innerWidth < 768) {
-                    els.resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-                showToast(`Đã tạo thông số Full Đỏ chuẩn nhất cho ${dev.name}!`, 'success');
-            }, 820);
-        }
-
-        els.generateBtn.addEventListener('click', triggerGenerateFlow);
-
-        // =========================================================================
-        // 8. COPY TO CLIPBOARD (Using document.execCommand for iframe compatibility)
-        // =========================================================================
-        els.copyAllBtn.addEventListener('click', () => {
-            if (!state.currentResult) return;
-            const r = state.currentResult;
-            const textToCopy = [
-                `🔥 CẤU HÌNH ĐỘ NHẠY FULL ĐỎ FREE FIRE 2026 🔥`,
-                `📱 Thiết bị: ${r.device.name} (${r.device.hz}Hz)`,
-                `🎯 Phong cách: ${r.weaponLabel} | ${r.swipeLabel}`,
-                `----------------------------------`,
-                `• Nhìn xung quanh (General): ${r.general}`,
-                `• Red Dot: ${r.redDot}`,
-                `• Ống ngắm 2x: ${r.scope2x}`,
-                `• Ống ngắm 4x: ${r.scope4x}`,
-                `• Ống ngắm bắn tỉa: ${r.sniper}`,
-                `• Nhìn tự do: ${r.freeLook}`,
-                `----------------------------------`,
-                `🔘 Kích thước Nút Bắn: ${r.fireButton}%`,
-                `⚡ ${r.dpiInfo.copyText}`,
-                `🚀 Nguồn: ANH HÀO DEV x FF PRO SENS`
-            ].join('\n');
-
-            const textArea = document.createElement('textarea');
-            textArea.value = textToCopy;
-            textArea.style.position = 'fixed';
-            textArea.style.left = '-9999px';
-            document.body.appendChild(textArea);
-            textArea.select();
-
-            try {
-                document.execCommand('copy');
-                showToast('Đã sao chép toàn bộ thông số độ nhạy & DPI!', 'success');
-            } catch (err) {
-                showToast('Không thể sao chép tự động, vui lòng thử lại.', 'info');
-            }
-            document.body.removeChild(textArea);
-        });
-
-        // =========================================================================
-        // 9. LOCALSTORAGE FAVORITE PROFILES MANAGER
-        // =========================================================================
-        function updateSavedUI() {
-            els.savedCount.textContent = state.savedProfiles.length;
-
-            if (state.savedProfiles.length === 0) {
-                els.savedProfilesList.innerHTML = `
-                    <div class="col-span-full text-center py-4 text-xs text-gray-400">
-                        Chưa có cấu hình nào được lưu. Nhấn nút <strong class="text-neon-gold">"LƯU YÊU THÍCH"</strong> ở bảng kết quả để lưu nhanh!
-                    </div>
-                `;
-                return;
-            }
-
-            els.savedProfilesList.innerHTML = state.savedProfiles.map((item, idx) => `
-                <div class="p-3 rounded-xl bg-carbon-900 border border-white/10 flex items-center justify-between gap-3">
-                    <div class="min-w-0">
-                        <div class="text-xs font-bold text-white truncate">${item.device.name}</div>
-                        <div class="text-[11px] text-gray-400 truncate">
-                            Gen: <span class="text-neon-red font-bold">${item.general}</span> • RedDot: <span class="text-neon-red font-bold">${item.redDot}</span> • Nút: <span class="text-neon-gold font-bold">${item.fireButton}%</span>
-                        </div>
-                        <div class="text-[10px] text-gray-500 mt-0.5">${item.dpiInfo.value} • ${item.weaponLabel}</div>
-                    </div>
-                    <div class="flex items-center gap-1.5 shrink-0">
-                        <button type="button" onclick="loadSavedProfile(${idx})" class="px-2.5 py-1.5 rounded-lg bg-neon-red/20 hover:bg-neon-red text-neon-glow hover:text-white text-xs font-bold transition cursor-pointer" title="Áp dụng">
-                            Dùng
-                        </button>
-                        <button type="button" onclick="deleteSavedProfile(${idx})" class="px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-red-900/50 text-gray-400 hover:text-red-300 text-xs transition cursor-pointer" title="Xóa">
-                            <i class="fa-solid fa-trash"></i>
-                        </button>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        els.saveProfileBtn.addEventListener('click', () => {
-            if (!state.currentResult) return;
-            // Avoid exact duplicate device + weapon + swipe
-            const existsIdx = state.savedProfiles.findIndex(p => 
-                p.device.name === state.currentResult.device.name &&
-                p.weaponLabel === state.currentResult.weaponLabel &&
-                p.swipeLabel === state.currentResult.swipeLabel
-            );
-
-            if (existsIdx !== -1) {
-                state.savedProfiles[existsIdx] = state.currentResult;
-            } else {
-                state.savedProfiles.unshift(state.currentResult);
-                if (state.savedProfiles.length > 10) state.savedProfiles.pop();
-            }
-
-            try {
-                localStorage.setItem('ff_pro_sens_2026_saved', JSON.stringify(state.savedProfiles));
-            } catch (e) {}
-
-            updateSavedUI();
-            showToast(`Đã lưu cấu hình ${state.currentResult.device.name} vào mục yêu thích!`, 'gold');
-        });
-
-        function loadSavedProfile(index) {
-            const prof = state.savedProfiles[index];
-            if (!prof) return;
-            selectOS(prof.device.os);
-            setSelectedDevice(prof.device);
-            renderResultToUI(prof);
-            els.savedProfilesPanel.classList.add('hidden');
-            showToast(`Đã tải lại cấu hình ${prof.device.name}!`, 'info');
-        }
-
-        function deleteSavedProfile(index) {
-            state.savedProfiles.splice(index, 1);
-            try {
-                localStorage.setItem('ff_pro_sens_2026_saved', JSON.stringify(state.savedProfiles));
-            } catch (e) {}
-            updateSavedUI();
-            showToast('Đã xóa cấu hình khỏi danh sách lưu.', 'info');
-        }
-
-        els.toggleSavedBtn.addEventListener('click', () => {
-            els.savedProfilesPanel.classList.toggle('hidden');
-        });
-
-        els.closeSavedBtn.addEventListener('click', () => {
-            els.savedProfilesPanel.classList.add('hidden');
-        });
-
-        // =========================================================================
-        // 10. ACCORDION INTERACTION
-        // =========================================================================
-        document.querySelectorAll('.accordion-trigger').forEach(trigger => {
-            trigger.addEventListener('click', () => {
-                const content = trigger.nextElementSibling;
-                const icon = trigger.querySelector('.fa-chevron-down');
-                const isHidden = content.classList.contains('hidden');
-
-                content.classList.toggle('hidden');
-                if (icon) {
-                    icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
-                }
-            });
-        });
-
-        // =========================================================================
-        // 11. INITIALIZE APP ON LOAD
-        // =========================================================================
-        window.addEventListener('DOMContentLoaded', () => {
-            renderBrandPills();
-            renderDeviceDropdown(false);
-            updateSavedUI();
-            // Render initial default profile immediately so page looks rich right away
-            const initialProfile = calculateSensitivityProfile();
-            renderResultToUI(initialProfile);
-        });
-    </script>
+    // Boot
+    initSpotlights();
+    els.deviceInput.value = state.query;
+    syncInputControls();
+    updateProfile();
+  </script>
 </body>
 </html>
